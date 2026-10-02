@@ -591,7 +591,23 @@ def render_puzzle_board(
                 const targetCode = dir === -1 ? prevCode : nextCode;
                 if (!targetCode) return;
 
-                // Execute navigation in parent window context to bypass iframe sandboxing
+                // Priority 1: Instantaneous Streamlit in-memory update (NO browser page reload)
+                try {{
+                    if (window.parent && window.parent.document) {{
+                        const targetTag = dir === -1 ? 'PREV_FLAG_BRIDGE' : 'NEXT_FLAG_BRIDGE';
+                        const btns = window.parent.document.querySelectorAll('button');
+                        for (let b of btns) {{
+                            if (b.innerText && b.innerText.includes(targetTag)) {{
+                                b.click();
+                                return;
+                            }}
+                        }}
+                    }}
+                }} catch (e) {{
+                    console.warn("Parent bridge click error:", e);
+                }}
+
+                // Priority 2: Script injection fallback (if bridge button is not yet rendered)
                 try {{
                     if (window.parent && window.parent.document) {{
                         const url = new URL(window.parent.location.href);

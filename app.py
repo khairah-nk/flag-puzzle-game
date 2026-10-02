@@ -251,6 +251,20 @@ st.markdown(f"""
         font-weight: 700;
         margin-bottom: 6px;
     }}
+
+    /* Stealth Navigation Bridge: Scoped exactly to bridge keys without touching any other widgets */
+    .st-key-nav_prev_bridge,
+    .st-key-nav_next_bridge {{
+        display: none !important;
+        position: fixed !important;
+        top: -9999px !important;
+        left: -9999px !important;
+        width: 0 !important;
+        height: 0 !important;
+        opacity: 0 !important;
+        overflow: hidden !important;
+        pointer-events: none !important;
+    }}
 </style>
 """, unsafe_allow_html=True)
 
@@ -551,6 +565,17 @@ else:
     )
     board_html_fresh = f"<!-- update_{st.session_state.current_code}_{st.session_state.scramble_seed}_{st.session_state.edition} -->\n" + board_html
     components.html(board_html_fresh, height=board_height, scrolling=False)
+
+    # Invisible Navigation Bridge (enables instantaneous in-memory rerun without browser page reload)
+    _c_prev, _c_next = st.columns(2)
+    with _c_prev:
+        if st.button("PREV_FLAG_BRIDGE", key="nav_prev_bridge"):
+            set_active_flag(prev_code)
+            st.rerun()
+    with _c_next:
+        if st.button("NEXT_FLAG_BRIDGE", key="nav_next_bridge"):
+            set_active_flag(next_code)
+            st.rerun()
 
     # For Adult Profile: Optional Details
     if not is_kids:
