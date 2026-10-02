@@ -45,7 +45,7 @@ st.set_page_config(
     page_title="Vexillo — Flag Puzzle Game & Explorer",
     page_icon="🚩",
     layout="wide",
-    initial_sidebar_state="expanded"
+    initial_sidebar_state="auto"
 )
 
 # Load and inject custom styling
@@ -182,52 +182,209 @@ st.markdown(f"""
 
     header[data-testid="stHeader"] {{
         background: transparent !important;
+        height: 2.2rem !important;
+        pointer-events: none !important;
+    }}
+    header[data-testid="stHeader"] * {{
+        pointer-events: none !important;
+    }}
+    header[data-testid="stHeader"] button,
+    header[data-testid="stHeader"] a {{
+        pointer-events: auto !important;
+    }}
+    footer {{
+        display: none !important;
     }}
     .block-container {{
-        padding-top: 0.8rem !important;
-        padding-bottom: 2rem !important;
+        padding-top: 0.35rem !important;
+        padding-bottom: 0.8rem !important;
         max-width: {container_max_w} !important;
     }}
     section[data-testid="stSidebar"] {{
         border-right: 1px solid rgba(255, 255, 255, 0.08);
+        width: 320px !important;
+        min-width: 320px !important;
+        background: #0B1120 !important;
+    }}
+    section[data-testid="stSidebar"] .block-container {{
+        padding-top: 0.85rem !important;
+        padding-bottom: 0.8rem !important;
+        padding-left: 1rem !important;
+        padding-right: 1rem !important;
+    }}
+    section[data-testid="stSidebar"] [data-testid="stVerticalBlock"] {{
+        gap: 0.75rem !important;
     }}
     
-    /* Native Streamlit Sidebar Expand Control - High Contrast Glowing Button */
-    [data-testid="collapsedControl"] {{
+    /* Clean, well-spaced sidebar labels - preventing any overlap with dropdowns */
+    section[data-testid="stSidebar"] [data-testid="stSelectbox"] {{
+        margin-bottom: 0.2rem !important;
+    }}
+    section[data-testid="stSidebar"] label[data-testid="stWidgetLabel"] {{
         display: flex !important;
-        visibility: visible !important;
-        opacity: 1 !important;
+        align-items: center !important;
+        min-height: 1.35rem !important;
+        margin-top: 0.15rem !important;
+        margin-bottom: 0.45rem !important;
+        padding: 0 !important;
+    }}
+    section[data-testid="stSidebar"] label[data-testid="stWidgetLabel"] p {{
+        font-size: 0.75rem !important;
+        font-weight: 700 !important;
+        color: #94A3B8 !important;
+        text-transform: uppercase !important;
+        letter-spacing: 0.05em !important;
+        margin: 0 !important;
+        line-height: 1.3 !important;
+    }}
+    
+    /* Completely hide native Streamlit collapsedControl & sidebar header to remove raw icon ligature wording */
+    [data-testid="collapsedControl"],
+    [data-testid="stSidebarHeader"],
+    [data-testid="stSidebarCollapseButton"],
+    [data-testid="stExpandSidebarButton"],
+    [data-testid="stSidebarCollapsedControl"],
+    button[data-testid="stBaseButton-header"] {{
+        display: none !important;
+        visibility: hidden !important;
+        opacity: 0 !important;
+        pointer-events: none !important;
+        width: 0 !important;
+        height: 0 !important;
+        overflow: hidden !important;
+        position: absolute !important;
+        top: -9999px !important;
+        left: -9999px !important;
+    }}
+
+    /* Floating Arrow Out (Show Sidebar) Button */
+    div.st-key-btn_expand_sidebar {{
         position: fixed !important;
         top: 14px !important;
         left: 14px !important;
-        z-index: 999999 !important;
-        background: #1E293B !important;
-        border: 2px solid #FBBF24 !important;
-        border-radius: 12px !important;
-        padding: 4px 8px !important;
-        box-shadow: 0 4px 15px rgba(251, 191, 36, 0.4) !important;
+        z-index: 1000000 !important;
+        width: 40px !important;
+        height: 40px !important;
+        pointer-events: auto !important;
+    }}
+    div.st-key-btn_expand_sidebar button {{
+        width: 40px !important;
+        height: 40px !important;
+        min-width: 40px !important;
+        min-height: 40px !important;
+        border-radius: 10px !important;
+        background: linear-gradient(135deg, #1E293B, #0F172A) !important;
+        border: 1.5px solid rgba(251, 191, 36, 0.75) !important;
+        color: #FBBF24 !important;
+        font-size: 1.15rem !important;
+        font-weight: 900 !important;
+        line-height: 1 !important;
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5), 0 0 12px rgba(251, 191, 36, 0.35) !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        padding: 0 !important;
         cursor: pointer !important;
-        transition: transform 0.15s ease, background 0.15s ease !important;
+        pointer-events: auto !important;
+        transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease !important;
     }}
-    [data-testid="collapsedControl"]:hover {{
+    div.st-key-btn_expand_sidebar button:hover {{
         transform: scale(1.08) !important;
-        background: #334155 !important;
+        background: linear-gradient(135deg, #334155, #1E293B) !important;
+        border-color: #FBBF24 !important;
+        color: #FFFFFF !important;
+        box-shadow: 0 6px 20px rgba(251, 191, 36, 0.6) !important;
     }}
-    [data-testid="collapsedControl"] svg {{
-        fill: #FBBF24 !important;
-        stroke: #FBBF24 !important;
+    div.st-key-btn_expand_sidebar button:active {{
+        transform: scale(0.95) !important;
     }}
 
-    /* Native Sidebar Close Chevron Button */
-    button[data-testid="stSidebarCollapseButton"] {{
-        background: rgba(244, 63, 94, 0.2) !important;
-        border: 1px solid rgba(244, 63, 94, 0.5) !important;
-        border-radius: 8px !important;
+    /* Arrow In (Hide Sidebar) Button */
+    div.st-key-sb_close_btn {{
+        display: flex !important;
+        justify-content: flex-end !important;
+    }}
+    div.st-key-sb_close_btn button {{
+        background: linear-gradient(135deg, #1E293B, #0F172A) !important;
+        border: 1.5px solid rgba(251, 191, 36, 0.65) !important;
+        color: #FBBF24 !important;
+        font-size: 1.15rem !important;
+        font-weight: 900 !important;
+        border-radius: 10px !important;
+        padding: 0 !important;
+        width: 38px !important;
+        height: 38px !important;
+        min-height: 38px !important;
+        min-width: 38px !important;
+        line-height: 1 !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.4), 0 0 10px rgba(251, 191, 36, 0.2) !important;
+        transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease !important;
+        cursor: pointer !important;
+    }}
+    div.st-key-sb_close_btn button:hover {{
+        transform: scale(1.08) !important;
+        background: #F59E0B !important;
+        color: #0F172A !important;
+        border-color: #F59E0B !important;
+        box-shadow: 0 4px 16px rgba(251, 191, 36, 0.5) !important;
+    }}
+    div.st-key-sb_close_btn button:active {{
+        transform: scale(0.95) !important;
+    }}
+
+    /* Sidebar Selectbox & Input Uniform Clean Styling */
+    section[data-testid="stSidebar"] div[data-baseweb="select"] {{
+        width: 100% !important;
+        margin-top: 0 !important;
+    }}
+    section[data-testid="stSidebar"] div[data-baseweb="select"] > div {{
+        background: #1E293B !important;
+        border: 1px solid rgba(255, 255, 255, 0.14) !important;
+        border-radius: 10px !important;
+        min-height: 42px !important;
+        height: auto !important;
+        padding-left: 8px !important;
+        padding-right: 6px !important;
+        font-size: 0.88rem !important;
+        font-weight: 600 !important;
+        color: #F8FAFC !important;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25) !important;
+        transition: border-color 0.15s ease, box-shadow 0.15s ease !important;
+    }}
+    section[data-testid="stSidebar"] div[data-baseweb="select"] span {{
+        white-space: nowrap !important;
+        font-size: 0.88rem !important;
+        font-weight: 600 !important;
         color: #F8FAFC !important;
     }}
-    button[data-testid="stSidebarCollapseButton"] svg {{
-        fill: #F43F5E !important;
-        stroke: #F43F5E !important;
+    section[data-testid="stSidebar"] div[data-baseweb="select"] > div:hover {{
+        border-color: #38BDF8 !important;
+        box-shadow: 0 4px 12px rgba(56, 189, 248, 0.2) !important;
+    }}
+    section[data-testid="stSidebar"] div[data-baseweb="select"] > div:focus-within {{
+        border-color: #FBBF24 !important;
+        box-shadow: 0 0 0 2px rgba(251, 191, 36, 0.35) !important;
+    }}
+    section[data-testid="stSidebar"] .st-key-sb_rand_btn button {{
+        background: linear-gradient(135deg, #1E293B, #334155) !important;
+        border: 1px solid rgba(251, 191, 36, 0.5) !important;
+        color: #FBBF24 !important;
+        border-radius: 10px !important;
+        font-weight: 700 !important;
+        font-size: 0.88rem !important;
+        min-height: 40px !important;
+        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3) !important;
+        transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease !important;
+    }}
+    section[data-testid="stSidebar"] .st-key-sb_rand_btn button:hover {{
+        transform: translateY(-1px) !important;
+        background: linear-gradient(135deg, #334155, #475569) !important;
+        border-color: #FBBF24 !important;
+        color: #FFFFFF !important;
+        box-shadow: 0 6px 18px rgba(251, 191, 36, 0.4) !important;
     }}
 
     /* Buttons */
@@ -239,17 +396,17 @@ st.markdown(f"""
     div[data-testid="stButton"] > button:hover {{
         transform: translateY(-2px);
     }}
-    
+
     .edition-pill {{
         display: inline-block;
         background: rgba(251, 191, 36, 0.15);
         color: #FBBF24;
         border: 1px solid rgba(251, 191, 36, 0.4);
         border-radius: 20px;
-        padding: 4px 12px;
-        font-size: 0.8rem;
+        padding: 3px 10px;
+        font-size: 0.78rem;
         font-weight: 700;
-        margin-bottom: 6px;
+        margin-bottom: 4px;
     }}
 
     /* Stealth Navigation Bridge: Scoped exactly to bridge keys without touching any other widgets */
@@ -265,53 +422,56 @@ st.markdown(f"""
         overflow: hidden !important;
         pointer-events: none !important;
     }}
+
+    /* Responsive adjustments for iPad & Tablets */
+    @media (max-width: 1024px) {{
+        .block-container {{
+            padding-top: 0.2rem !important;
+            padding-bottom: 0.5rem !important;
+            padding-left: 0.5rem !important;
+            padding-right: 0.5rem !important;
+        }}
+        section[data-testid="stSidebar"] {{
+            width: 300px !important;
+            min-width: 300px !important;
+        }}
+    }}
 </style>
 """, unsafe_allow_html=True)
+
+# ==========================================
+# FLOATING ARROW OUT BUTTON (When Sidebar is Hidden)
+# ==========================================
+if not st.session_state.show_sidebar:
+    if st.button("▶", key="btn_expand_sidebar"):
+        st.session_state.show_sidebar = True
+        st.rerun()
 
 # ==========================================
 # SIDEBAR CONTROLS
 # ==========================================
 if st.session_state.show_sidebar:
     with st.sidebar:
-        # Header with Logo & Close Button
-        col_sb_title, col_sb_close = st.columns([3, 1])
+        # Header with Logo & Arrow In Button (Hide Sidebar)
+        col_sb_title, col_sb_close = st.columns([3.6, 1.4], vertical_alignment="center")
         with col_sb_title:
             st.markdown("""
                 <div style="display: flex; align-items: center; gap: 8px;">
-                    <span style="font-size: 1.8rem;">🚩</span>
+                    <span style="font-size: 1.4rem;">🚩</span>
                     <div>
-                        <h2 style="font-size: 1.35rem; font-weight: 800; margin: 0; line-height: 1.1;">VEXILLO</h2>
-                        <p style="font-size: 0.75rem; color: #94A3B8; margin: 0;">World & Malaysia</p>
+                        <h2 style="font-size: 1.1rem; font-weight: 800; margin: 0; line-height: 1.1; color: #F8FAFC; letter-spacing: -0.01em;">VEXILLO</h2>
+                        <p style="font-size: 0.68rem; color: #94A3B8; margin: 0; font-weight: 500;">Flag Puzzle & Atlas</p>
                     </div>
                 </div>
             """, unsafe_allow_html=True)
         with col_sb_close:
-            if st.button("✕", help="Hide Sidebar"):
+            if st.button("◀", key="sb_close_btn"):
                 st.session_state.show_sidebar = False
                 st.rerun()
-        
-        st.markdown("---")
 
-        # 0. PAGE MODE NAVIGATION
-        st.markdown("### 🧭 Mode / Page")
-        nav_options = ["🧩 Flag Puzzle", "📖 Flag Atlas (View All)"]
-        nav_idx = 0 if st.session_state.current_page == "puzzle" else 1
-        chosen_nav = st.radio(
-            "Mode:",
-            options=nav_options,
-            index=nav_idx,
-            key=f"mode_nav_{st.session_state.current_page}",
-            label_visibility="collapsed"
-        )
-        new_nav = "puzzle" if "Puzzle" in chosen_nav else "explorer"
-        if new_nav != st.session_state.current_page:
-            set_page(new_nav)
-            st.rerun()
+        st.markdown("<div style='height: 1px; background: rgba(255, 255, 255, 0.08); margin: 8px 0 16px 0;'></div>", unsafe_allow_html=True)
 
-        st.markdown("---")
-
-        # 1. SPECIAL EDITION SELECTOR
-        st.markdown("### 🏆 Flag Edition")
+        # 1. FLAG EDITION
         edition_options = [EDITION_WORLD, EDITION_MALAYSIA, EDITION_USA]
         ed_idx = 0
         if st.session_state.edition == EDITION_MALAYSIA:
@@ -319,11 +479,11 @@ if st.session_state.show_sidebar:
         elif st.session_state.edition == EDITION_USA:
             ed_idx = 2
 
-        selected_edition = st.radio(
-            "Edition:",
+        selected_edition = st.selectbox(
+            "🏆 Flag Edition",
             options=edition_options,
             index=ed_idx,
-            label_visibility="collapsed"
+            key="sb_edition_select"
         )
 
         if selected_edition != st.session_state.edition:
@@ -336,61 +496,49 @@ if st.session_state.show_sidebar:
                 set_active_flag("jp")
             st.rerun()
 
-        st.markdown("---")
-
-        # 2. AGE GROUP PROFILE
-        st.markdown("### 👤 Player Profile")
-        selected_profile = st.radio(
-            "Profile:",
-            options=[PROFILE_KIDS, PROFILE_ADULT],
-            index=0 if st.session_state.age_profile == PROFILE_KIDS else 1,
-            label_visibility="collapsed"
-        )
-
-        if selected_profile != st.session_state.age_profile:
-            st.session_state.age_profile = selected_profile
-            st.session_state.num_pieces = 4 if selected_profile == PROFILE_KIDS else 9
-            st.rerun()
+        # 2. PROFILE & DIFFICULTY (Two clean, balanced columns)
+        prof_col1, prof_col2 = st.columns(2)
+        with prof_col1:
+            selected_profile = st.selectbox(
+                "👤 Mode",
+                options=[PROFILE_KIDS, PROFILE_ADULT],
+                index=0 if st.session_state.age_profile == PROFILE_KIDS else 1,
+                format_func=lambda x: "👶 Toddler" if x == PROFILE_KIDS else "🧑 Adult",
+                key="sb_profile_select"
+            )
+            if selected_profile != st.session_state.age_profile:
+                st.session_state.age_profile = selected_profile
+                st.session_state.num_pieces = 4 if selected_profile == PROFILE_KIDS else 9
+                st.rerun()
 
         is_kids = (st.session_state.age_profile == PROFILE_KIDS)
         piece_options_dict = PIECE_OPTIONS_KIDS if is_kids else PIECE_OPTIONS_ADULT
-
-        st.markdown("---")
-
-        # 3. PIECE COUNT SELECTOR (MINIMUM 4)
-        st.markdown("### 🧩 Puzzle Pieces")
-        piece_labels = {k: v["label"] for k, v in piece_options_dict.items()}
         piece_keys = list(piece_options_dict.keys())
-        
         if st.session_state.num_pieces not in piece_keys:
             st.session_state.num_pieces = piece_keys[0]
 
-        chosen_piece_count = st.select_slider(
-            "Pieces:",
-            options=piece_keys,
-            value=st.session_state.num_pieces,
-            format_func=lambda x: piece_labels[x],
-            label_visibility="collapsed"
-        )
+        with prof_col2:
+            piece_idx = piece_keys.index(st.session_state.num_pieces)
+            chosen_piece_count = st.selectbox(
+                "🧩 Pieces",
+                options=piece_keys,
+                index=piece_idx,
+                format_func=lambda x: f"{x} Pieces",
+                key="sb_pieces_select"
+            )
+            if chosen_piece_count != st.session_state.num_pieces:
+                st.session_state.num_pieces = chosen_piece_count
+                st.rerun()
 
-        if chosen_piece_count != st.session_state.num_pieces:
-            st.session_state.num_pieces = chosen_piece_count
-            st.rerun()
-
-        st.caption(piece_options_dict[st.session_state.num_pieces]["desc"])
-
-        st.markdown("---")
-
-        # 4. REGION / STATE FILTER & PICKER
+        # 3. REGION & FLAG SELECTION (Full-width rows so text is never truncated)
         active_pool = catalog.get_by_edition(st.session_state.edition, st.session_state.continent)
 
         if st.session_state.edition == EDITION_WORLD:
-            st.markdown("### 🌍 World Region")
             chosen_continent = st.selectbox(
-                "Continent:",
+                "🌍 World Region",
                 options=CONTINENTS,
-                index=CONTINENTS.index(st.session_state.continent),
-                label_visibility="collapsed"
+                index=CONTINENTS.index(st.session_state.continent) if st.session_state.continent in CONTINENTS else 0,
+                key="sb_continent_select"
             )
             if chosen_continent != st.session_state.continent:
                 st.session_state.continent = chosen_continent
@@ -402,29 +550,25 @@ if st.session_state.show_sidebar:
 
         pool_names = [f"{c['name']}" for c in active_pool]
         pool_codes = [c['code'] for c in active_pool]
-
         curr_entry = catalog.get_by_code(st.session_state.current_code)
         curr_name = curr_entry["name"] if curr_entry else (pool_names[0] if pool_names else "")
-
         curr_idx = pool_names.index(curr_name) if curr_name in pool_names else 0
 
-        picker_title = "🎌 Select State" if st.session_state.edition in [EDITION_MALAYSIA, EDITION_USA] else "🎌 Select Country"
-        st.markdown(f"### {picker_title}")
+        picker_label = "🎌 State Flag" if st.session_state.edition in [EDITION_MALAYSIA, EDITION_USA] else "🎌 Country Flag"
         chosen_entry_name = st.selectbox(
-            "Entry:",
+            picker_label,
             options=pool_names,
             index=curr_idx,
-            key=f"sb_country_{st.session_state.current_code}",
-            label_visibility="collapsed"
+            key=f"sb_country_{st.session_state.current_code}"
         )
         if chosen_entry_name != curr_name and chosen_entry_name in pool_names:
             new_code = pool_codes[pool_names.index(chosen_entry_name)]
             set_active_flag(new_code)
             st.rerun()
 
-        # 5. RANDOM BUTTON
-        st.markdown("<div style='height: 8px;'></div>", unsafe_allow_html=True)
-        if st.button("🎲 Random Flag", use_container_width=True):
+        # 4. RANDOM FLAG BUTTON
+        st.markdown("<div style='height: 2px;'></div>", unsafe_allow_html=True)
+        if st.button("🎲 Random Flag", key="sb_rand_btn", use_container_width=True):
             rand_c = catalog.get_random_entry(
                 st.session_state.edition,
                 st.session_state.continent,
@@ -436,24 +580,18 @@ if st.session_state.show_sidebar:
 # ==========================================
 # MAIN INTERFACE & NAVIGATION BAR
 # ==========================================
-# Top Action Row: Toggle Sidebar Button & Page Switcher
-top_col_menu, top_col_nav, top_col_spacer = st.columns([1.5, 3.5, 1.5])
-with top_col_menu:
-    sidebar_btn_text = "✕ Hide Sidebar" if st.session_state.show_sidebar else "☰ Show Menu"
-    if st.button(sidebar_btn_text, use_container_width=True):
-        st.session_state.show_sidebar = not st.session_state.show_sidebar
-        st.rerun()
-
+# Clean Centered Top Page Switcher
+top_col_sp1, top_col_nav, top_col_sp2 = st.columns([1.5, 3.4, 1.5])
 with top_col_nav:
     nav_c1, nav_c2 = st.columns(2)
     is_puz = (st.session_state.current_page == "puzzle")
     with nav_c1:
-        if st.button("🧩 Flag Puzzle", use_container_width=True, type="primary" if is_puz else "secondary"):
+        if st.button("🧩 Flag Puzzle", key="top_nav_puzzle", use_container_width=True, type="primary" if is_puz else "secondary"):
             if not is_puz:
                 set_page("puzzle")
                 st.rerun()
     with nav_c2:
-        if st.button("📖 View All Flags", use_container_width=True, type="primary" if not is_puz else "secondary"):
+        if st.button("📖 View All Flags", key="top_nav_atlas", use_container_width=True, type="primary" if not is_puz else "secondary"):
             if is_puz:
                 set_page("explorer")
                 st.rerun()
@@ -539,17 +677,17 @@ else:
     st.markdown(f"""
         <div style="text-align: center; margin-bottom: 2px;">
             <span class="edition-pill">{edition_badge}</span>
-            <h1 style="font-size: 1.9rem; font-weight: 800; margin: 0; color: #F8FAFC; letter-spacing: -0.02em;">
+            <h1 style="font-size: 1.7rem; font-weight: 800; margin: 0; color: #F8FAFC; letter-spacing: -0.02em;">
                 {country_name}
             </h1>
-            <p style="color: #94A3B8; font-size: 0.85rem; margin: 0;">
+            <p style="color: #94A3B8; font-size: 0.82rem; margin: 0;">
                 {country_data.get('capital', '')} • {st.session_state.num_pieces} Pieces • Drag & Drop to Solve
             </p>
         </div>
     """, unsafe_allow_html=True)
 
     # PUZZLE BOARD WITH DIRECTLY CENTERED SIDE ARROWS
-    board_height = 860 if is_kids else 700
+    board_height = 475 if is_kids else 460
     board_html = render_puzzle_board(
         country=country_data,
         pieces_b64=pieces_b64,

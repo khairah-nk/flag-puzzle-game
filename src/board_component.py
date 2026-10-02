@@ -48,6 +48,7 @@ def render_puzzle_board(
     <html lang="en">
     <head>
         <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
@@ -69,6 +70,15 @@ def render_puzzle_board(
                 padding: 0;
                 user-select: none;
                 -webkit-user-select: none;
+                -webkit-touch-callout: none;
+            }}
+
+            html, body {{
+                width: 100%;
+                height: 100%;
+                overflow: hidden;
+                overscroll-behavior: none;
+                -webkit-overflow-scrolling: touch;
             }}
 
             body {{
@@ -79,20 +89,70 @@ def render_puzzle_board(
                 flex-direction: column;
                 align-items: center;
                 justify-content: flex-start;
-                padding: 4px 8px 16px 8px;
-                overflow-x: hidden;
-                overflow-y: auto;
+                padding: 2px 6px 8px 6px;
             }}
 
-            /* Top HUD Bar */
-            .hud-bar {{
+            /* ========================================================
+               COMPACT TOOLBAR ABOVE PUZZLE
+               (Target flag preview, pronunciation, and moves counter)
+               ======================================================== */
+            .puzzle-toolbar {{
                 width: 100%;
-                max-width: 660px;
+                max-width: 540px;
                 display: flex;
                 align-items: center;
                 justify-content: space-between;
-                gap: 12px;
-                margin-bottom: 8px;
+                gap: 8px;
+                background: linear-gradient(135deg, rgba(30, 41, 59, 0.75) 0%, rgba(15, 23, 42, 0.85) 100%);
+                border: 1px solid rgba(255, 255, 255, 0.1);
+                border-radius: 9999px;
+                padding: 4px 12px 4px 5px;
+                margin-bottom: 6px;
+                box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+                backdrop-filter: blur(8px);
+                -webkit-backdrop-filter: blur(8px);
+            }}
+
+            /* Compact Target Flag Reference Preview */
+            .target-flag-card {{
+                display: inline-flex;
+                align-items: center;
+                gap: 7px;
+                background: rgba(15, 23, 42, 0.75);
+                border: 1.5px solid rgba(251, 191, 36, 0.4);
+                border-radius: 9999px;
+                padding: 3px 10px 3px 3px;
+                cursor: pointer;
+                transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+                flex-shrink: 0;
+                touch-action: manipulation;
+            }}
+
+            .target-flag-card:hover {{
+                transform: translateY(-1px) scale(1.02);
+                border-color: #FBBF24;
+                box-shadow: 0 3px 10px rgba(251, 191, 36, 0.3);
+            }}
+
+            .target-flag-thumb {{
+                width: 36px;
+                height: 24px;
+                object-fit: cover;
+                background: rgba(0, 0, 0, 0.4);
+                border-radius: 4px;
+                border: 1px solid rgba(255, 255, 255, 0.3);
+                display: block;
+                flex-shrink: 0;
+            }}
+
+            .target-flag-label {{
+                font-family: var(--font-display);
+                color: #FBBF24;
+                font-weight: 700;
+                font-size: 0.76rem;
+                letter-spacing: 0.02em;
+                white-space: nowrap;
+                user-select: none;
             }}
 
             /* Audio Speech Button */
@@ -101,25 +161,28 @@ def render_puzzle_board(
                 color: #FFFFFF;
                 font-family: var(--font-display);
                 font-weight: 700;
-                font-size: { "1.05rem" if is_kids else "0.92rem" };
+                font-size: 0.82rem;
                 border: none;
                 border-radius: 9999px;
-                padding: { "9px 20px" if is_kids else "7px 16px" };
+                padding: 5px 13px;
                 cursor: pointer;
                 display: inline-flex;
                 align-items: center;
-                gap: 8px;
-                box-shadow: 0 4px 14px rgba(244, 63, 94, 0.4);
+                gap: 5px;
+                box-shadow: 0 3px 10px rgba(244, 63, 94, 0.35);
                 transition: transform 0.15s ease, box-shadow 0.15s ease;
+                touch-action: manipulation;
+                white-space: nowrap;
+                flex-shrink: 0;
             }}
 
             .speech-btn:hover {{
-                transform: translateY(-2px) scale(1.03);
-                box-shadow: 0 6px 20px rgba(244, 63, 94, 0.6);
+                transform: translateY(-1px) scale(1.02);
+                box-shadow: 0 5px 16px rgba(244, 63, 94, 0.55);
             }}
 
             .speech-btn:active {{
-                transform: translateY(0) scale(0.98);
+                transform: translateY(0) scale(0.97);
             }}
 
             .speech-btn.speaking {{
@@ -128,70 +191,31 @@ def render_puzzle_board(
 
             @keyframes pulse-ring {{
                 0% {{ box-shadow: 0 0 0 0 rgba(244, 63, 94, 0.7); }}
-                70% {{ box-shadow: 0 0 0 12px rgba(244, 63, 94, 0); }}
+                70% {{ box-shadow: 0 0 0 10px rgba(244, 63, 94, 0); }}
                 100% {{ box-shadow: 0 0 0 0 rgba(244, 63, 94, 0); }}
             }}
 
-            /* Moves Pill */
+            /* Moves & Timer Pill */
+            .hud-stats {{
+                display: flex;
+                align-items: center;
+                gap: 6px;
+                flex-shrink: 0;
+            }}
+
             .moves-pill {{
                 background: { "rgba(251, 191, 36, 0.15)" if is_kids else "rgba(99, 102, 241, 0.15)" };
                 border: 1px solid { "rgba(251, 191, 36, 0.35)" if is_kids else "rgba(99, 102, 241, 0.3)" };
                 color: { "#FBBF24" if is_kids else "#A5B4FC" };
                 font-family: var(--font-mono);
                 font-weight: 700;
-                padding: 6px 14px;
+                padding: 4px 10px;
                 border-radius: 9999px;
-                font-size: 0.9rem;
+                font-size: 0.76rem;
                 display: flex;
                 align-items: center;
-                gap: 6px;
-            }}
-
-            /* Kids: Target Goal Flag & Story Container */
-            .goal-showcase {{
-                width: 100%;
-                max-width: 660px;
-                background: linear-gradient(135deg, rgba(30, 41, 59, 0.8) 0%, rgba(15, 23, 42, 0.9) 100%);
-                border: 2px solid #FBBF24;
-                border-radius: 16px;
-                padding: 8px 12px;
-                margin-bottom: 10px;
-                display: flex;
-                align-items: center;
-                gap: 12px;
-                box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
-            }}
-
-            .goal-flag-thumb {{
-                width: 110px;
-                height: 70px;
-                object-fit: contain;
-                background: rgba(0, 0, 0, 0.3);
-                border-radius: 8px;
-                border: 2px solid rgba(255, 255, 255, 0.3);
-                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
-                flex-shrink: 0;
-            }}
-
-            .goal-info {{
-                flex: 1;
-            }}
-
-            .goal-tag {{
-                font-family: var(--font-display);
-                color: #FBBF24;
-                font-weight: 800;
-                font-size: 0.85rem;
-                text-transform: uppercase;
-                letter-spacing: 0.05em;
-                margin-bottom: 2px;
-            }}
-
-            .goal-story {{
-                font-size: 0.92rem;
-                line-height: 1.35;
-                color: #F8FAFC;
-                font-weight: 500;
+                gap: 5px;
+                white-space: nowrap;
             }}
 
             /* ========================================================
@@ -200,42 +224,43 @@ def render_puzzle_board(
             .arena-row {{
                 position: relative;
                 width: 100%;
-                max-width: 730px;
+                max-width: 580px;
                 display: flex;
                 align-items: center;
                 justify-content: center;
-                gap: 16px;
-                margin: 4px 0 8px 0;
+                gap: 12px;
+                margin: 2px 0 6px 0;
             }}
 
             .nav-arrow-btn {{
-                width: 54px;
-                height: 54px;
-                min-width: 54px;
-                min-height: 54px;
+                width: 44px;
+                height: 44px;
+                min-width: 44px;
+                min-height: 44px;
                 border-radius: 50%;
                 background: linear-gradient(135deg, rgba(30, 41, 59, 0.95), rgba(15, 23, 42, 0.98));
-                border: 2.5px solid rgba(251, 191, 36, 0.6);
+                border: 2px solid rgba(251, 191, 36, 0.6);
                 color: #FBBF24;
-                font-size: 1.6rem;
+                font-size: 1.35rem;
                 font-weight: 900;
                 line-height: 1;
                 display: flex;
                 align-items: center;
                 justify-content: center;
                 cursor: pointer;
-                box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5), 0 0 16px rgba(251, 191, 36, 0.25);
+                box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5), 0 0 12px rgba(251, 191, 36, 0.25);
                 transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s ease, border-color 0.2s ease, background 0.2s ease;
                 flex-shrink: 0;
                 user-select: none;
                 -webkit-user-select: none;
+                touch-action: manipulation;
             }}
 
             .nav-arrow-btn:hover {{
-                transform: scale(1.16);
+                transform: scale(1.12);
                 border-color: #FBBF24;
                 background: linear-gradient(135deg, #1E293B, #334155);
-                box-shadow: 0 12px 28px rgba(0, 0, 0, 0.6), 0 0 25px rgba(251, 191, 36, 0.65);
+                box-shadow: 0 10px 24px rgba(0, 0, 0, 0.6), 0 0 20px rgba(251, 191, 36, 0.65);
                 color: #FFFFFF;
             }}
 
@@ -246,18 +271,20 @@ def render_puzzle_board(
             .puzzle-arena {{
                 position: relative;
                 width: 100%;
-                max-width: 580px;
+                max-width: 460px;
                 aspect-ratio: {aspect_ratio};
                 background: { "rgba(15, 23, 42, 0.7)" if is_kids else "#0F172A" };
-                border: 3px solid { "rgba(251, 191, 36, 0.5)" if is_kids else "rgba(255, 255, 255, 0.12)" };
-                border-radius: { "18px" if is_kids else "14px" };
-                padding: { "8px" if is_kids else "8px" };
-                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+                border: 2.5px solid { "rgba(251, 191, 36, 0.5)" if is_kids else "rgba(255, 255, 255, 0.12)" };
+                border-radius: { "16px" if is_kids else "12px" };
+                padding: { "6px" if is_kids else "6px" };
+                box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
                 display: grid;
                 grid-template-rows: repeat({rows}, 1fr);
                 grid-template-columns: repeat({cols}, 1fr);
-                gap: { "8px" if is_kids else "6px" };
+                gap: { "6px" if is_kids else "5px" };
                 overflow: hidden;
+                touch-action: none;
+                overscroll-behavior: none;
                 transition: gap 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease, transform 0.4s ease;
             }}
 
@@ -309,14 +336,19 @@ def render_puzzle_board(
                 background-size: 100% 100% !important;
                 background-position: center;
                 background-repeat: no-repeat;
-                border-radius: { "12px" if is_kids else "8px" };
+                border-radius: { "10px" if is_kids else "7px" };
                 border: 2px solid rgba(255, 255, 255, 0.18);
-                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+                box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
                 cursor: grab;
-                transition: transform 0.18s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.18s ease, box-shadow 0.18s ease, opacity 0.15s ease, border-radius 0.3s ease;
+                transition: transform 0.22s cubic-bezier(0.34, 1.3, 0.64, 1), border-color 0.2s ease, box-shadow 0.2s ease, opacity 0.18s ease;
                 display: flex;
                 align-items: center;
                 justify-content: center;
+                touch-action: none;
+                -webkit-user-drag: element;
+                user-select: none;
+                -webkit-user-select: none;
+                will-change: transform, box-shadow;
             }}
 
             /* When solved, tile borders disappear so the flag seamlessly unites */
@@ -330,40 +362,40 @@ def render_puzzle_board(
             .puzzle-tile:hover {{
                 transform: scale(1.025);
                 border-color: var(--accent);
-                box-shadow: 0 8px 20px rgba(56, 189, 248, 0.35);
+                box-shadow: 0 6px 16px rgba(56, 189, 248, 0.35);
                 z-index: 5;
             }}
 
             .puzzle-tile.dragging {{
-                opacity: 0.6;
-                transform: scale(0.96) rotate(-2deg);
-                border: 3px dashed var(--primary) !important;
+                opacity: 0.65;
+                filter: brightness(1.08);
+                border: 2.5px dashed var(--accent) !important;
                 cursor: grabbing;
-                z-index: 15;
+                z-index: 40;
             }}
 
             .puzzle-tile.drag-over {{
                 border-color: #38BDF8 !important;
-                border-width: 4px !important;
+                border-width: 3px !important;
                 outline: 3px solid rgba(56, 189, 248, 0.6);
-                transform: scale(1.05);
-                box-shadow: 0 10px 25px rgba(56, 189, 248, 0.5);
-                z-index: 10;
+                transform: scale(1.06) !important;
+                box-shadow: 0 10px 24px rgba(56, 189, 248, 0.55) !important;
+                z-index: 25;
             }}
 
             .puzzle-tile.selected {{
                 border-color: #38BDF8 !important;
-                border-width: 4px !important;
+                border-width: 3.5px !important;
                 outline: 3px solid rgba(56, 189, 248, 0.5);
-                transform: scale(1.04) translateY(-3px);
-                box-shadow: 0 10px 25px rgba(56, 189, 248, 0.5);
+                transform: scale(1.03) translateY(-2px);
+                box-shadow: 0 8px 20px rgba(56, 189, 248, 0.5);
                 z-index: 10;
                 animation: gentle-wobble 0.8s ease-in-out infinite alternate;
             }}
 
             @keyframes gentle-wobble {{
-                0% {{ transform: scale(1.04) translateY(-3px) rotate(-0.5deg); }}
-                100% {{ transform: scale(1.04) translateY(-3px) rotate(0.5deg); }}
+                0% {{ transform: scale(1.03) translateY(-2px) rotate(-0.5deg); }}
+                100% {{ transform: scale(1.03) translateY(-2px) rotate(0.5deg); }}
             }}
 
             /* ========================================================
@@ -371,19 +403,20 @@ def render_puzzle_board(
                ======================================================== */
             .victory-banner {{
                 width: 100%;
-                max-width: 580px;
-                background: linear-gradient(135deg, rgba(30, 41, 59, 0.95) 0%, rgba(15, 23, 42, 0.98) 100%);
+                max-width: 440px;
+                background: linear-gradient(135deg, rgba(16, 185, 129, 0.25) 0%, rgba(30, 41, 59, 0.96) 100%);
                 border: 2px solid #10B981;
-                border-radius: 14px;
-                padding: 10px 16px;
-                margin-top: 10px;
+                border-radius: 12px;
+                padding: 6px 14px;
+                margin-top: 6px;
                 display: none;
                 flex-direction: column;
                 align-items: center;
-                gap: 6px;
+                justify-content: center;
+                gap: 2px;
                 text-align: center;
-                box-shadow: 0 8px 24px rgba(16, 185, 129, 0.3);
-                animation: pop-in 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+                box-shadow: 0 4px 16px rgba(16, 185, 129, 0.35);
+                animation: pop-in 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
             }}
 
             .victory-banner.show {{
@@ -391,98 +424,187 @@ def render_puzzle_board(
             }}
 
             @keyframes pop-in {{
-                0% {{ opacity: 0; transform: translateY(12px) scale(0.95); }}
+                0% {{ opacity: 0; transform: translateY(6px) scale(0.96); }}
                 100% {{ opacity: 1; transform: translateY(0px) scale(1); }}
             }}
 
             .victory-title {{
                 font-family: var(--font-display);
                 color: #FBBF24;
-                font-size: { "1.35rem" if is_kids else "1.2rem" };
+                font-size: { "1.2rem" if is_kids else "1.1rem" };
                 font-weight: 900;
                 display: flex;
                 align-items: center;
-                gap: 8px;
+                justify-content: center;
+                gap: 6px;
+                letter-spacing: 0.01em;
             }}
 
             .victory-subtitle {{
-                font-size: 0.92rem;
+                font-size: 0.88rem;
                 color: #F8FAFC;
-                font-weight: 600;
+                font-weight: 700;
             }}
 
-            .victory-actions {{
-                display: flex;
-                gap: 10px;
-                margin-top: 4px;
-                flex-wrap: wrap;
-                justify-content: center;
-            }}
-
-            .victory-btn {{
-                background: #FFFFFF;
-                color: #0F172A;
-                font-family: var(--font-display);
-                font-weight: 800;
-                font-size: 0.9rem;
-                padding: 7px 18px;
-                border-radius: 9999px;
-                border: none;
-                cursor: pointer;
-                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
-                transition: transform 0.15s ease;
-            }}
-
-            .victory-btn:hover {{
-                transform: translateY(-2px) scale(1.04);
-            }}
-
-            /* Bottom Normal Controls */
+            /* Consistently Positioned Scramble / Reset Below Puzzle */
             .bottom-bar {{
                 width: 100%;
-                max-width: 660px;
+                max-width: 480px;
                 display: flex;
                 align-items: center;
-                justify-content: space-between;
-                margin-top: 10px;
+                justify-content: center;
+                margin-top: 8px;
+                gap: 10px;
+            }}
+
+            .scramble-btn {{
+                background: linear-gradient(135deg, rgba(30, 41, 59, 0.9) 0%, rgba(15, 23, 42, 0.95) 100%);
+                color: #FBBF24;
+                font-family: var(--font-display);
+                font-weight: 700;
+                font-size: 0.85rem;
+                border: 1.5px solid rgba(251, 191, 36, 0.45);
+                border-radius: 10px;
+                padding: 6px 20px;
+                cursor: pointer;
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35), 0 0 10px rgba(251, 191, 36, 0.15);
+                transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+                display: inline-flex;
+                align-items: center;
+                gap: 7px;
+                touch-action: manipulation;
+            }}
+
+            .scramble-btn:hover {{
+                transform: translateY(-2px);
+                background: linear-gradient(135deg, #334155, #1E293B);
+                border-color: #FBBF24;
+                color: #FFFFFF;
+                box-shadow: 0 6px 20px rgba(251, 191, 36, 0.4);
+            }}
+
+            .scramble-btn:active {{
+                transform: translateY(0) scale(0.97);
+            }}
+
+            /* Target Flag Full Resolution Lightbox Modal */
+            .flag-modal {{
+                display: none;
+                position: fixed;
+                inset: 0;
+                background: rgba(11, 17, 32, 0.85);
+                backdrop-filter: blur(8px);
+                -webkit-backdrop-filter: blur(8px);
+                z-index: 200;
+                align-items: center;
+                justify-content: center;
+                padding: 20px;
+            }}
+
+            .flag-modal.show {{
+                display: flex;
+            }}
+
+            .flag-modal-content {{
+                background: linear-gradient(135deg, #1E293B, #0F172A);
+                border: 2px solid #FBBF24;
+                border-radius: 16px;
+                padding: 16px;
+                max-width: 440px;
+                width: 100%;
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7), 0 0 25px rgba(251, 191, 36, 0.35);
+                display: flex;
+                flex-direction: column;
+                align-items: center;
                 gap: 12px;
             }}
 
-            .action-btn {{
-                background: rgba(255, 255, 255, 0.08);
-                color: var(--text-main);
-                font-family: var(--font-body);
-                font-weight: 600;
-                font-size: 0.88rem;
-                border: 1px solid rgba(255, 255, 255, 0.12);
-                border-radius: 8px;
-                padding: 7px 14px;
-                cursor: pointer;
-                transition: all 0.2s ease;
-                display: inline-flex;
+            .flag-modal-header {{
+                width: 100%;
+                display: flex;
                 align-items: center;
-                gap: 6px;
+                justify-content: space-between;
             }}
 
-            .action-btn:hover {{
-                background: rgba(255, 255, 255, 0.16);
+            .flag-modal-title {{
+                font-family: var(--font-display);
+                font-weight: 800;
+                font-size: 0.95rem;
+                color: #FBBF24;
             }}
 
-            /* Adult Peek Box */
-            .peek-container {{
-                display: none;
-                margin-top: 8px;
-                text-align: center;
+            .flag-modal-close {{
+                background: rgba(255, 255, 255, 0.1);
+                border: none;
+                color: #CBD5E1;
+                font-size: 1.1rem;
+                width: 28px;
+                height: 28px;
+                border-radius: 50%;
+                cursor: pointer;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                transition: background 0.15s ease, color 0.15s ease;
             }}
 
-            .peek-container.visible {{
-                display: block;
+            .flag-modal-close:hover {{
+                background: #F43F5E;
+                color: #FFFFFF;
             }}
 
-            .peek-flag-img {{
-                max-width: 200px;
-                border-radius: 8px;
-                border: 2px solid rgba(255, 255, 255, 0.2);
+            .flag-modal-img {{
+                max-width: 100%;
+                max-height: 240px;
+                border-radius: 10px;
+                border: 1.5px solid rgba(255, 255, 255, 0.2);
+                box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+                object-fit: contain;
+            }}
+
+            /* Responsive rules for mobile & tablet */
+            @media (max-width: 560px) {{
+                .puzzle-toolbar, .arena-row, .puzzle-arena, .victory-banner, .bottom-bar {{
+                    max-width: 100% !important;
+                }}
+                .puzzle-toolbar {{
+                    border-radius: 12px;
+                    padding: 5px 8px;
+                    gap: 6px;
+                }}
+                .target-flag-card {{
+                    padding: 2px 7px 2px 2px;
+                }}
+                .target-flag-thumb {{
+                    width: 30px;
+                    height: 20px;
+                }}
+                .target-flag-label {{
+                    font-size: 0.7rem;
+                }}
+                .speech-btn {{
+                    font-size: 0.76rem;
+                    padding: 4px 10px;
+                }}
+                .moves-pill {{
+                    font-size: 0.72rem;
+                    padding: 3px 8px;
+                }}
+                .arena-row {{
+                    gap: 8px;
+                }}
+                .nav-arrow-btn {{
+                    width: 38px;
+                    height: 38px;
+                    min-width: 38px;
+                    min-height: 38px;
+                    font-size: 1.15rem;
+                }}
+                .puzzle-arena {{
+                    max-width: 340px;
+                    gap: 4px !important;
+                    padding: 4px !important;
+                }}
             }}
 
             /* Canvas Confetti */
@@ -497,16 +619,22 @@ def render_puzzle_board(
     <body>
         <canvas id="confetti-canvas"></canvas>
 
-        <!-- Top HUD -->
-        <div class="hud-bar">
-            <!-- Big Speech Button -->
-            <button class="speech-btn" id="say-name-btn" onclick="speakCountryName()">
+        <!-- Compact Unified Toolbar above Puzzle -->
+        <div class="puzzle-toolbar">
+            <!-- Compact Target Flag Reference Preview -->
+            <div class="target-flag-card" onclick="openFlagModal()" title="Target flag (Click for full view)">
+                <img class="target-flag-thumb" src="{full_flag_b64}" alt="{country_name}">
+                <span class="target-flag-label">Target flag</span>
+            </div>
+
+            <!-- Pronunciation Button -->
+            <button class="speech-btn" id="say-name-btn" onclick="speakCountryName()" title="Hear name pronunciation">
                 <span>🔊</span>
                 <span>Say "{country_name}"</span>
             </button>
 
-            <!-- Moves & Timer -->
-            <div style="display: flex; gap: 8px;">
+            <!-- Moves Counter & Timer -->
+            <div class="hud-stats">
                 <div class="moves-pill">
                     <span>🎯</span>
                     <span id="moves-label">Moves: 0</span>
@@ -514,17 +642,6 @@ def render_puzzle_board(
                 { f'<div class="moves-pill"><span>⏱️</span><span id="timer-label">0:00</span></div>' if not is_kids else '' }
             </div>
         </div>
-
-        <!-- Kids: Permanently Visible Goal Flag & Whimsical Story -->
-        { f'''
-        <div class="goal-showcase">
-            <img class="goal-flag-thumb" src="{full_flag_b64}" alt="{country_name}">
-            <div class="goal-info">
-                <div class="goal-tag">🎯 Goal: Match this flag!</div>
-                <div class="goal-story">{kid_story}</div>
-            </div>
-        </div>
-        ''' if is_kids else '' }
 
         <!-- Main Puzzle Arena with Vertically Centered Side Arrows -->
         <div class="arena-row">
@@ -539,43 +656,33 @@ def render_puzzle_board(
             </button>
         </div>
 
-        <!-- Joyful Celebration Banner (Placed Below Flag, Flag is 100% visible!) -->
+        <!-- Joyful Celebration Banner (Short & random praise, placed below flag, does not cover it) -->
         <div class="victory-banner" id="victory-banner">
-            <div class="victory-title">
-                <span>⭐</span>
-                <span>{ "LOOK! THE FLAG IS DANCING FOR YOU!" if is_kids else "PUZZLE SOLVED!" }</span>
-                <span>⭐</span>
+            <div class="victory-title" id="victory-title">
+                <span id="victory-title-text">⭐ Good job!</span>
             </div>
-            <div class="victory-subtitle">
-                { f"You solved the flag of <b>{country_name}</b>! Great job!" if is_kids else f"Country: <b>{country_name}</b> | Capital: <b>{capital}</b>" }
-            </div>
-            <div class="victory-actions">
-                <button class="victory-btn" onclick="speakCountryName()">
-                    🔊 Say "{country_name}" Again
-                </button>
-                <button class="victory-btn" style="background: #F43F5E; color: white;" onclick="scramblePuzzle()">
-                    🔄 Scramble & Play Again
-                </button>
+            <div class="victory-subtitle" id="victory-subtitle">
+                {country_name}!
             </div>
         </div>
 
-        <!-- Bottom Controls -->
-        <div class="bottom-bar">
-            <button class="action-btn" onclick="scramblePuzzle()">
+        <!-- Consistently Positioned Scramble / Reset below the puzzle -->
+        <div class="bottom-bar" id="bottom-bar">
+            <button class="scramble-btn" onclick="scramblePuzzle()" title="Shuffle puzzle pieces">
                 <span>🔀</span> Scramble / Reset
             </button>
-            { '' if is_kids else f'''
-            <button class="action-btn" onclick="togglePeek()">
-                <span>👁️</span> <span id="peek-btn-text">Peek Target Flag</span>
-            </button>
-            ''' }
         </div>
 
-        { '' if is_kids else f'''
-        <div class="peek-container" id="peek-box">
-            <img class="peek-flag-img" src="{full_flag_b64}" alt="{country_name}">
+        <!-- Target Flag Full Resolution Lightbox Modal -->
+        <div id="flag-modal" class="flag-modal" onclick="closeFlagModal()">
+            <div class="flag-modal-content" onclick="event.stopPropagation()">
+                <div class="flag-modal-header">
+                    <span class="flag-modal-title">🏁 Target Flag: {country_name}</span>
+                    <button class="flag-modal-close" onclick="closeFlagModal()" aria-label="Close">✕</button>
+                </div>
+                <img class="flag-modal-img" src="{full_flag_b64}" alt="{country_name}">
+            </div>
         </div>
-        ''' }
 
         <script>
             const pieces = {pieces_json};
@@ -700,11 +807,39 @@ def render_puzzle_board(
                 }}
             }}
 
+            const praises = [
+                {{ text: "⭐ Good job!", voice: "Good job!" }},
+                {{ text: "🎉 Great job!", voice: "Great job!" }},
+                {{ text: "🌟 Awesome!", voice: "Awesome!" }},
+                {{ text: "⭐ Super job!", voice: "Super job!" }},
+                {{ text: "🎉 You did it!", voice: "You did it!" }},
+                {{ text: "🌟 Well done!", voice: "Well done!" }},
+                {{ text: "⭐ Fantastic!", voice: "Fantastic!" }},
+                {{ text: "🎉 High five!", voice: "High five!" }},
+                {{ text: "🌟 Super star!", voice: "Super star!" }},
+                {{ text: "🎈 Woohoo!", voice: "Woohoo!" }},
+                {{ text: "🏆 Brilliant!", voice: "Brilliant!" }},
+                {{ text: "✨ Amazing!", voice: "Amazing!" }},
+                {{ text: "⭐ Way to go!", voice: "Way to go!" }}
+            ];
+
+            function speakVictoryPraise(praiseVoice) {{
+                if ('speechSynthesis' in window) {{
+                    window.speechSynthesis.cancel();
+                    const text = `${{praiseVoice}} ${{countryName}}!`;
+                    const utterance = new SpeechSynthesisUtterance(text);
+                    utterance.rate = isKids ? 0.92 : 1.0;
+                    utterance.pitch = isKids ? 1.2 : 1.0;
+                    window.speechSynthesis.speak(utterance);
+                }}
+            }}
+
             // State
             let currentBoard = [...originalScramble];
             let selectedTileSlot = null;
             let moves = 0;
             let isSolved = false;
+            let isSwapping = false;
             let timerSeconds = 0;
             let timerInterval = null;
             let dragSourceSlot = null;
@@ -724,23 +859,139 @@ def render_puzzle_board(
                 }}, 1000);
             }}
 
-            function swapSlots(slotA, slotB) {{
-                if (slotA === slotB || isSolved) return;
+            function swapSlots(slotA, slotB, isTouchDrag = false, startTileRect = null) {{
+                if (slotA === slotB || isSolved || isSwapping) return;
+
+                const arena = document.getElementById('puzzle-arena');
+                if (!arena) return;
+
+                const tileA = arena.querySelector(`.puzzle-tile[data-slot="${{slotA}}"]`);
+                const tileB = arena.querySelector(`.puzzle-tile[data-slot="${{slotB}}"]`);
+
+                if (!tileA || !tileB) {{
+                    const temp = currentBoard[slotA];
+                    currentBoard[slotA] = currentBoard[slotB];
+                    currentBoard[slotB] = temp;
+                    renderBoard();
+                    checkWinCondition(true);
+                    return;
+                }}
+
+                isSwapping = true;
                 playChime(587.33, 'sine', 0.15);
-                const temp = currentBoard[slotA];
-                currentBoard[slotA] = currentBoard[slotB];
-                currentBoard[slotB] = temp;
-                selectedTileSlot = null;
                 moves++;
-                document.getElementById('moves-label').innerText = `Moves: ${{moves}}`;
-                renderBoard();
-                checkWinCondition(true);
+                const movesEl = document.getElementById('moves-label');
+                if (movesEl) movesEl.innerText = `Moves: ${{moves}}`;
+                selectedTileSlot = null;
+
+                // Clear highlights
+                tileA.classList.remove('dragging', 'drag-over', 'selected');
+                tileB.classList.remove('dragging', 'drag-over', 'selected');
+
+                tileA.style.pointerEvents = 'none';
+                tileB.style.pointerEvents = 'none';
+                tileA.style.zIndex = '35';
+                tileB.style.zIndex = '25';
+
+                const rectB = tileB.getBoundingClientRect();
+                const animDuration = 240;
+                const cubicCurve = 'cubic-bezier(0.34, 1.25, 0.64, 1)';
+
+                if (isTouchDrag && startTileRect) {{
+                    // Touch drag: tileA glides from current finger position into tileB's slot
+                    const targetDxA = rectB.left - startTileRect.left;
+                    const targetDyA = rectB.top - startTileRect.top;
+                    const targetDxB = startTileRect.left - rectB.left;
+                    const targetDyB = startTileRect.top - rectB.top;
+
+                    tileA.style.transition = `transform ${{animDuration}}ms ${{cubicCurve}}, box-shadow ${{animDuration}}ms ease`;
+                    tileB.style.transition = `transform ${{animDuration}}ms ${{cubicCurve}}, box-shadow ${{animDuration}}ms ease`;
+
+                    tileA.style.transform = `translate(${{targetDxA}}px, ${{targetDyA}}px) scale(1)`;
+                    tileB.style.transform = `translate(${{targetDxB}}px, ${{targetDyB}}px) scale(0.96)`;
+                    tileA.style.boxShadow = '0 12px 28px rgba(56, 189, 248, 0.55)';
+                    tileB.style.boxShadow = '0 6px 16px rgba(0, 0, 0, 0.35)';
+                }} else {{
+                    // Desktop drop, click swap, or tap swap: slide across each other
+                    const rectA = tileA.getBoundingClientRect();
+                    const dx = rectB.left - rectA.left;
+                    const dy = rectB.top - rectA.top;
+
+                    tileA.style.transition = `transform ${{animDuration}}ms ${{cubicCurve}}, box-shadow ${{animDuration}}ms ease`;
+                    tileB.style.transition = `transform ${{animDuration}}ms ${{cubicCurve}}, box-shadow ${{animDuration}}ms ease`;
+
+                    tileA.style.transform = `translate(${{dx}}px, ${{dy}}px) scale(1.05)`;
+                    tileB.style.transform = `translate(${{-dx}}px, ${{-dy}}px) scale(0.95)`;
+                    tileA.style.boxShadow = '0 12px 28px rgba(56, 189, 248, 0.55)';
+                    tileB.style.boxShadow = '0 6px 16px rgba(0, 0, 0, 0.35)';
+                }}
+
+                setTimeout(() => {{
+                    const temp = currentBoard[slotA];
+                    currentBoard[slotA] = currentBoard[slotB];
+                    currentBoard[slotB] = temp;
+                    renderBoard();
+                    isSwapping = false;
+                    checkWinCondition(true);
+                }}, animDuration);
+            }}
+
+            function getTileSlotFromCoords(x, y) {{
+                const el = document.elementFromPoint(x, y);
+                if (el) {{
+                    const tile = el.closest('.puzzle-tile');
+                    if (tile) {{
+                        const s = parseInt(tile.getAttribute('data-slot'), 10);
+                        if (!isNaN(s)) return s;
+                    }}
+                }}
+                // Fallback: If dropped/hovered in gap between tiles or near boundary
+                const arena = document.getElementById('puzzle-arena');
+                if (!arena) return null;
+                const rect = arena.getBoundingClientRect();
+                if (x >= rect.left - 40 && x <= rect.right + 40 &&
+                    y >= rect.top - 40 && y <= rect.bottom + 40) {{
+                    const tiles = arena.querySelectorAll('.puzzle-tile');
+                    let closestSlot = null;
+                    let minDist = Infinity;
+                    tiles.forEach(tile => {{
+                        const tr = tile.getBoundingClientRect();
+                        const cx = tr.left + tr.width / 2;
+                        const cy = tr.top + tr.height / 2;
+                        const d = Math.hypot(cx - x, cy - y);
+                        if (d < minDist) {{
+                            minDist = d;
+                            closestSlot = parseInt(tile.getAttribute('data-slot'), 10);
+                        }}
+                    }});
+                    return closestSlot;
+                }}
+                return null;
             }}
 
             function renderBoard() {{
                 const arena = document.getElementById('puzzle-arena');
                 const oldTiles = arena.querySelectorAll('.puzzle-tile');
                 oldTiles.forEach(t => t.remove());
+
+                // Arena dragover / drop catch-all (for desktop drops in gaps between tiles)
+                if (arena && !arena.dataset.dropBound) {{
+                    arena.dataset.dropBound = "true";
+                    arena.addEventListener('dragover', (e) => {{
+                        e.preventDefault();
+                        if (e.dataTransfer) e.dataTransfer.dropEffect = 'move';
+                    }});
+                    arena.addEventListener('drop', (e) => {{
+                        e.preventDefault();
+                        if (dragSourceSlot === null || isSwapping) return;
+                        const destSlot = getTileSlotFromCoords(e.clientX, e.clientY);
+                        const fromSlot = dragSourceSlot;
+                        dragSourceSlot = null;
+                        if (destSlot !== null && destSlot !== fromSlot) {{
+                            swapSlots(fromSlot, destSlot, false);
+                        }}
+                    }});
+                }}
 
                 for (let slot = 0; slot < currentBoard.length; slot++) {{
                     const pieceIndex = currentBoard[slot];
@@ -750,12 +1001,14 @@ def render_puzzle_board(
                     tileEl.setAttribute('data-slot', slot);
                     tileEl.setAttribute('draggable', 'true');
 
-                    // Drag & Drop
+                    // ============================================
+                    // HTML5 Native Drag & Drop (Desktop mouse)
+                    // ============================================
                     tileEl.addEventListener('dragstart', (e) => {{
-                        if (isSolved) {{ e.preventDefault(); return; }}
+                        if (isSolved || isSwapping) {{ e.preventDefault(); return; }}
                         dragSourceSlot = slot;
                         e.dataTransfer.effectAllowed = 'move';
-                        e.dataTransfer.setData('text/plain', slot);
+                        e.dataTransfer.setData('text/plain', String(slot));
                         tileEl.classList.add('dragging');
                     }});
 
@@ -767,8 +1020,10 @@ def render_puzzle_board(
 
                     tileEl.addEventListener('dragover', (e) => {{
                         e.preventDefault();
-                        e.dataTransfer.dropEffect = 'move';
-                        tileEl.classList.add('drag-over');
+                        if (e.dataTransfer) e.dataTransfer.dropEffect = 'move';
+                        if (!isSwapping) {{
+                            tileEl.classList.add('drag-over');
+                        }}
                     }});
 
                     tileEl.addEventListener('dragleave', () => {{
@@ -778,54 +1033,127 @@ def render_puzzle_board(
                     tileEl.addEventListener('drop', (e) => {{
                         e.preventDefault();
                         tileEl.classList.remove('drag-over');
-                        const fromSlot = dragSourceSlot !== null ? dragSourceSlot : parseInt(e.dataTransfer.getData('text/plain'));
+                        if (isSwapping) return;
+                        const raw = e.dataTransfer ? e.dataTransfer.getData('text/plain') : null;
+                        const fromSlot = dragSourceSlot !== null ? dragSourceSlot : parseInt(raw, 10);
                         const toSlot = slot;
+                        dragSourceSlot = null;
                         if (!isNaN(fromSlot) && fromSlot !== toSlot) {{
-                            swapSlots(fromSlot, toSlot);
+                            swapSlots(fromSlot, toSlot, false);
                         }}
                     }});
 
-                    // Touch Drag & Drop
+                    // ============================================
+                    // Touch Drag & Drop (iPad / Mobile / Tablet)
+                    // ============================================
                     let touchMoved = false;
+                    let touchStartX = 0;
+                    let touchStartY = 0;
+                    let startTileRect = null;
+
                     tileEl.addEventListener('touchstart', (e) => {{
-                        if (isSolved) return;
+                        if (isSolved || isSwapping) return;
                         dragSourceSlot = slot;
                         touchMoved = false;
+                        const touch = e.touches[0];
+                        touchStartX = touch.clientX;
+                        touchStartY = touch.clientY;
+                        startTileRect = tileEl.getBoundingClientRect();
                         tileEl.classList.add('dragging');
                     }}, {{ passive: true }});
 
                     tileEl.addEventListener('touchmove', (e) => {{
-                        touchMoved = true;
-                    }}, {{ passive: true }});
+                        if (dragSourceSlot === null || isSwapping) return;
+                        const touch = e.touches[0];
+                        const dx = touch.clientX - touchStartX;
+                        const dy = touch.clientY - touchStartY;
+                        const dist = Math.hypot(dx, dy);
+
+                        // Strict iPad scroll prevention when moving a puzzle piece
+                        if (dist > 6 || touchMoved) {{
+                            touchMoved = true;
+                            if (e.cancelable) e.preventDefault();
+                            e.stopPropagation();
+
+                            // Silky smooth physical drag: piece follows finger in real-time
+                            tileEl.style.transition = 'none';
+                            tileEl.style.transform = `translate(${{dx}}px, ${{dy}}px) scale(1.06)`;
+                            tileEl.style.zIndex = '50';
+                            tileEl.style.boxShadow = '0 14px 30px rgba(0,0,0,0.5), 0 0 18px rgba(56,189,248,0.6)';
+                            tileEl.style.pointerEvents = 'none'; // Enables elementFromPoint to find target underneath
+                        }}
+
+                        // High-precision hover target highlight
+                        const hoveredSlot = getTileSlotFromCoords(touch.clientX, touch.clientY);
+                        document.querySelectorAll('.puzzle-tile').forEach((t) => {{
+                            const s = parseInt(t.getAttribute('data-slot'), 10);
+                            if (hoveredSlot !== null && s === hoveredSlot && s !== dragSourceSlot) {{
+                                t.classList.add('drag-over');
+                            }} else {{
+                                t.classList.remove('drag-over');
+                            }}
+                        }});
+                    }}, {{ passive: false }});
 
                     tileEl.addEventListener('touchend', (e) => {{
-                        tileEl.classList.remove('dragging');
-                        if (dragSourceSlot === null) return;
-                        
+                        tileEl.style.pointerEvents = '';
+                        document.querySelectorAll('.puzzle-tile').forEach(t => t.classList.remove('drag-over'));
+                        if (dragSourceSlot === null || isSwapping) return;
+
                         if (touchMoved) {{
+                            if (e.cancelable) e.preventDefault();
                             const touch = e.changedTouches[0];
-                            const targetElement = document.elementFromPoint(touch.clientX, touch.clientY);
-                            if (targetElement) {{
-                                const destTile = targetElement.closest('.puzzle-tile');
-                                if (destTile) {{
-                                    const destSlot = parseInt(destTile.getAttribute('data-slot'));
-                                    if (!isNaN(destSlot) && destSlot !== dragSourceSlot) {{
-                                        swapSlots(dragSourceSlot, destSlot);
-                                        dragSourceSlot = null;
-                                        return;
-                                    }}
-                                }}
+                            const destSlot = getTileSlotFromCoords(touch.clientX, touch.clientY);
+                            if (destSlot !== null && destSlot !== dragSourceSlot) {{
+                                const fromSlot = dragSourceSlot;
+                                dragSourceSlot = null;
+                                swapSlots(fromSlot, destSlot, true, startTileRect);
+                                return;
+                            }} else {{
+                                // Cancelled or dropped on same slot: smooth spring return to origin
+                                tileEl.style.transition = 'transform 0.22s cubic-bezier(0.34, 1.3, 0.64, 1), box-shadow 0.22s ease';
+                                tileEl.style.transform = 'translate(0px, 0px) scale(1)';
+                                tileEl.style.boxShadow = '';
+                                setTimeout(() => {{
+                                    tileEl.classList.remove('dragging');
+                                    tileEl.style.zIndex = '';
+                                    tileEl.style.transition = '';
+                                }}, 220);
                             }}
-                        }}
-                        
-                        if (!touchMoved) {{
+                        }} else {{
+                            // Quick tap to select/swap
+                            tileEl.classList.remove('dragging');
+                            tileEl.style.transform = '';
+                            tileEl.style.zIndex = '';
+                            if (e.cancelable) e.preventDefault();
                             onTileClick(slot);
                         }}
                         dragSourceSlot = null;
+                    }}, {{ passive: false }});
+
+                    tileEl.addEventListener('touchcancel', () => {{
+                        tileEl.style.pointerEvents = '';
+                        tileEl.style.transition = 'transform 0.2s ease';
+                        tileEl.style.transform = 'translate(0px, 0px) scale(1)';
+                        tileEl.style.boxShadow = '';
+                        setTimeout(() => {{
+                            tileEl.classList.remove('dragging');
+                            tileEl.style.zIndex = '';
+                            tileEl.style.transition = '';
+                        }}, 200);
+                        document.querySelectorAll('.puzzle-tile').forEach(t => t.classList.remove('drag-over'));
+                        dragSourceSlot = null;
+                        touchMoved = false;
                     }});
 
-                    // Click to swap
-                    tileEl.addEventListener('click', () => onTileClick(slot));
+                    // ============================================
+                    // Click to swap fallback (Desktop mouse clicks)
+                    // ============================================
+                    tileEl.addEventListener('click', () => {{
+                        if (!touchMoved) {{
+                            onTileClick(slot);
+                        }}
+                    }});
 
                     arena.appendChild(tileEl);
                 }}
@@ -834,7 +1162,7 @@ def render_puzzle_board(
             }}
 
             function onTileClick(slot) {{
-                if (isSolved) return;
+                if (isSolved || isSwapping) return;
 
                 if (selectedTileSlot === null) {{
                     selectedTileSlot = slot;
@@ -845,7 +1173,10 @@ def render_puzzle_board(
                     playChime(329.6, 'sine', 0.08);
                     updateTileSelection();
                 }} else {{
-                    swapSlots(selectedTileSlot, slot);
+                    const fromSlot = selectedTileSlot;
+                    selectedTileSlot = null;
+                    updateTileSelection();
+                    swapSlots(fromSlot, slot, false);
                 }}
             }}
 
@@ -884,18 +1215,30 @@ def render_puzzle_board(
                         if (arena) arena.classList.remove('dancing');
                     }}, 4000);
 
+                    // Pick random short praise variation to keep kids focused
+                    const randomPraise = praises[Math.floor(Math.random() * praises.length)];
+                    const titleTextEl = document.getElementById('victory-title-text');
+                    if (titleTextEl) {{
+                        titleTextEl.innerText = randomPraise.text;
+                    }}
+                    const subtitleEl = document.getElementById('victory-subtitle');
+                    if (subtitleEl) {{
+                        subtitleEl.innerText = `${{countryName}}!`;
+                    }}
+
                     const victoryBanner = document.getElementById('victory-banner');
                     if (victoryBanner) victoryBanner.classList.add('show');
                     
                     if (triggerCelebration) {{
                         playVictoryFanfare();
-                        speakCountryName();
+                        speakVictoryPraise(randomPraise.voice);
                         launchConfetti();
                     }}
                 }}
             }}
 
             function scramblePuzzle() {{
+                if (isSwapping) return;
                 isSolved = false;
                 selectedTileSlot = null;
                 moves = 0;
@@ -915,6 +1258,8 @@ def render_puzzle_board(
 
                 const victoryBanner = document.getElementById('victory-banner');
                 if (victoryBanner) victoryBanner.classList.remove('show');
+                const bottomBar = document.getElementById('bottom-bar');
+                if (bottomBar) bottomBar.style.display = 'flex';
 
                 let indices = [...Array(totalPieces).keys()];
                 for (let i = indices.length - 1; i > 0; i--) {{
@@ -930,17 +1275,18 @@ def render_puzzle_board(
                 startTimer();
             }}
 
+            function openFlagModal() {{
+                const modal = document.getElementById('flag-modal');
+                if (modal) modal.classList.add('show');
+            }}
+
+            function closeFlagModal() {{
+                const modal = document.getElementById('flag-modal');
+                if (modal) modal.classList.remove('show');
+            }}
+
             function togglePeek() {{
-                const box = document.getElementById('peek-box');
-                const btn = document.getElementById('peek-btn-text');
-                if (!box || !btn) return;
-                if (box.classList.contains('visible')) {{
-                    box.classList.remove('visible');
-                    btn.innerText = 'Peek Target Flag';
-                }} else {{
-                    box.classList.add('visible');
-                    btn.innerText = 'Hide Target Flag';
-                }}
+                openFlagModal();
             }}
 
             // Confetti
@@ -992,6 +1338,13 @@ def render_puzzle_board(
                 }}
                 animate();
             }}
+
+            // Prevent scrolling on touchmove inside iframe during active piece drag
+            window.addEventListener('touchmove', (e) => {{
+                if (dragSourceSlot !== null && e.cancelable) {{
+                    e.preventDefault();
+                }}
+            }}, {{ passive: false }});
 
             window.addEventListener('load', () => {{
                 renderBoard();
