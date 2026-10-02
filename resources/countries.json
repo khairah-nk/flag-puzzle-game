@@ -1,0 +1,2002 @@
+[
+  {
+    "code": "af",
+    "name": "Afghanistan",
+    "continent": "Asia",
+    "capital": "Kabul",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Afghanistan filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "al",
+    "name": "Albania",
+    "continent": "Europe",
+    "capital": "Tirana",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Albania filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "dz",
+    "name": "Algeria",
+    "continent": "Africa",
+    "capital": "Algiers",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Algeria filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "as",
+    "name": "American Samoa",
+    "continent": "Oceania",
+    "capital": "Pago Pago",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of American Samoa filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ad",
+    "name": "Andorra",
+    "continent": "Europe",
+    "capital": "Andorra la Vella",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Andorra filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ao",
+    "name": "Angola",
+    "continent": "Africa",
+    "capital": "Luanda",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Angola filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ai",
+    "name": "Anguilla",
+    "continent": "Americas",
+    "capital": "The Valley",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Anguilla filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "aq",
+    "name": "Antarctica",
+    "continent": "Oceania",
+    "capital": "",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Antarctica filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ag",
+    "name": "Antigua and Barbuda",
+    "continent": "Americas",
+    "capital": "Saint John's",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Antigua and Barbuda filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ar",
+    "name": "Argentina",
+    "continent": "Americas",
+    "capital": "Buenos Aires",
+    "difficulty": 1,
+    "kid_story": "Two soft sky-blue skies hugging a fluffy white cloud that has a smiling golden sun face!"
+  },
+  {
+    "code": "am",
+    "name": "Armenia",
+    "continent": "Asia",
+    "capital": "Yerevan",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Armenia filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "aw",
+    "name": "Aruba",
+    "continent": "Americas",
+    "capital": "Oranjestad",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Aruba filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "au",
+    "name": "Australia",
+    "continent": "Oceania",
+    "capital": "Canberra",
+    "difficulty": 1,
+    "kid_story": "A bright blue sea with a constellation of twinkling stars and a cool Union Jack corner!"
+  },
+  {
+    "code": "at",
+    "name": "Austria",
+    "continent": "Europe",
+    "capital": "Vienna",
+    "difficulty": 1,
+    "kid_story": "A vibrant flag of Austria filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "az",
+    "name": "Azerbaijan",
+    "continent": "Asia",
+    "capital": "Baku",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Azerbaijan filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "bs",
+    "name": "Bahamas",
+    "continent": "Americas",
+    "capital": "Nassau",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Bahamas filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "bh",
+    "name": "Bahrain",
+    "continent": "Asia",
+    "capital": "Manama",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Bahrain filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "bd",
+    "name": "Bangladesh",
+    "continent": "Asia",
+    "capital": "Dhaka",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Bangladesh filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "bb",
+    "name": "Barbados",
+    "continent": "Americas",
+    "capital": "Bridgetown",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Barbados filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "by",
+    "name": "Belarus",
+    "continent": "Europe",
+    "capital": "Minsk",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Belarus filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "be",
+    "name": "Belgium",
+    "continent": "Europe",
+    "capital": "Brussels",
+    "difficulty": 1,
+    "kid_story": "A vibrant flag of Belgium filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "bz",
+    "name": "Belize",
+    "continent": "Americas",
+    "capital": "Belmopan",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Belize filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "bj",
+    "name": "Benin",
+    "continent": "Africa",
+    "capital": "Porto-Novo",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Benin filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "bm",
+    "name": "Bermuda",
+    "continent": "Americas",
+    "capital": "Hamilton",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Bermuda filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "bt",
+    "name": "Bhutan",
+    "continent": "Asia",
+    "capital": "Thimphu",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Bhutan filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "bo",
+    "name": "Bolivia",
+    "continent": "Americas",
+    "capital": "Sucre",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Bolivia filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ba",
+    "name": "Bosnia and Herzegovina",
+    "continent": "Europe",
+    "capital": "Sarajevo",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Bosnia and Herzegovina filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "bw",
+    "name": "Botswana",
+    "continent": "Africa",
+    "capital": "Gaborone",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Botswana filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "bv",
+    "name": "Bouvet Island",
+    "continent": "Oceania",
+    "capital": "",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Bouvet Island filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "br",
+    "name": "Brazil",
+    "continent": "Americas",
+    "capital": "Brasília",
+    "difficulty": 1,
+    "kid_story": "A giant green jungle blanket with a golden treasure diamond and a starry blue night globe inside!"
+  },
+  {
+    "code": "io",
+    "name": "British Indian Ocean Territory",
+    "continent": "Africa",
+    "capital": "Diego Garcia",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of British Indian Ocean Territory filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "vg",
+    "name": "British Virgin Islands",
+    "continent": "Americas",
+    "capital": "Road Town",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of British Virgin Islands filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "bn",
+    "name": "Brunei",
+    "continent": "Asia",
+    "capital": "Bandar Seri Begawan",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Brunei filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "bg",
+    "name": "Bulgaria",
+    "continent": "Europe",
+    "capital": "Sofia",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Bulgaria filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "bf",
+    "name": "Burkina Faso",
+    "continent": "Africa",
+    "capital": "Ouagadougou",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Burkina Faso filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "bi",
+    "name": "Burundi",
+    "continent": "Africa",
+    "capital": "Gitega",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Burundi filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "kh",
+    "name": "Cambodia",
+    "continent": "Asia",
+    "capital": "Phnom Penh",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Cambodia filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "cm",
+    "name": "Cameroon",
+    "continent": "Africa",
+    "capital": "Yaoundé",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Cameroon filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ca",
+    "name": "Canada",
+    "continent": "Americas",
+    "capital": "Ottawa",
+    "difficulty": 1,
+    "kid_story": "A bright red pancake maple leaf with two big red forest stripes on each side!"
+  },
+  {
+    "code": "cv",
+    "name": "Cape Verde",
+    "continent": "Africa",
+    "capital": "Praia",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Cape Verde filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "bq",
+    "name": "Caribbean Netherlands",
+    "continent": "Americas",
+    "capital": "Kralendijk",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Caribbean Netherlands filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ky",
+    "name": "Cayman Islands",
+    "continent": "Americas",
+    "capital": "George Town",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Cayman Islands filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "cf",
+    "name": "Central African Republic",
+    "continent": "Africa",
+    "capital": "Bangui",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Central African Republic filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "td",
+    "name": "Chad",
+    "continent": "Africa",
+    "capital": "N'Djamena",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Chad filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "cl",
+    "name": "Chile",
+    "continent": "Americas",
+    "capital": "Santiago",
+    "difficulty": 1,
+    "kid_story": "A vibrant flag of Chile filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "cn",
+    "name": "China",
+    "continent": "Asia",
+    "capital": "Beijing",
+    "difficulty": 1,
+    "kid_story": "A big lucky red silk blanket with one giant golden star and four baby stars pointing at it!"
+  },
+  {
+    "code": "cx",
+    "name": "Christmas Island",
+    "continent": "Oceania",
+    "capital": "Flying Fish Cove",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Christmas Island filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "cc",
+    "name": "Cocos (Keeling) Islands",
+    "continent": "Oceania",
+    "capital": "West Island",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Cocos (Keeling) Islands filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "co",
+    "name": "Colombia",
+    "continent": "Americas",
+    "capital": "Bogotá",
+    "difficulty": 1,
+    "kid_story": "A vibrant flag of Colombia filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "km",
+    "name": "Comoros",
+    "continent": "Africa",
+    "capital": "Moroni",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Comoros filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ck",
+    "name": "Cook Islands",
+    "continent": "Oceania",
+    "capital": "Avarua",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Cook Islands filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "cr",
+    "name": "Costa Rica",
+    "continent": "Americas",
+    "capital": "San José",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Costa Rica filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "hr",
+    "name": "Croatia",
+    "continent": "Europe",
+    "capital": "Zagreb",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Croatia filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "cu",
+    "name": "Cuba",
+    "continent": "Americas",
+    "capital": "Havana",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Cuba filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "cw",
+    "name": "Curaçao",
+    "continent": "Americas",
+    "capital": "Willemstad",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Curaçao filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "cy",
+    "name": "Cyprus",
+    "continent": "Europe",
+    "capital": "Nicosia",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Cyprus filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "cz",
+    "name": "Czech Republic",
+    "continent": "Europe",
+    "capital": "Prague",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Czech Republic filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "cd",
+    "name": "DR Congo",
+    "continent": "Africa",
+    "capital": "Kinshasa",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of DR Congo filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "dk",
+    "name": "Denmark",
+    "continent": "Europe",
+    "capital": "Copenhagen",
+    "difficulty": 1,
+    "kid_story": "A vibrant flag of Denmark filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "dj",
+    "name": "Djibouti",
+    "continent": "Africa",
+    "capital": "Djibouti",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Djibouti filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "dm",
+    "name": "Dominica",
+    "continent": "Americas",
+    "capital": "Roseau",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Dominica filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "do",
+    "name": "Dominican Republic",
+    "continent": "Americas",
+    "capital": "Santo Domingo",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Dominican Republic filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ec",
+    "name": "Ecuador",
+    "continent": "Americas",
+    "capital": "Quito",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Ecuador filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "eg",
+    "name": "Egypt",
+    "continent": "Africa",
+    "capital": "Cairo",
+    "difficulty": 1,
+    "kid_story": "Three bold stripes (red, white, and black) guarded by a majestic golden flying eagle!"
+  },
+  {
+    "code": "sv",
+    "name": "El Salvador",
+    "continent": "Americas",
+    "capital": "San Salvador",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of El Salvador filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "gq",
+    "name": "Equatorial Guinea",
+    "continent": "Africa",
+    "capital": "Malabo",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Equatorial Guinea filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "er",
+    "name": "Eritrea",
+    "continent": "Africa",
+    "capital": "Asmara",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Eritrea filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ee",
+    "name": "Estonia",
+    "continent": "Europe",
+    "capital": "Tallinn",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Estonia filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "sz",
+    "name": "Eswatini",
+    "continent": "Africa",
+    "capital": "Lobamba",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Eswatini filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "et",
+    "name": "Ethiopia",
+    "continent": "Africa",
+    "capital": "Addis Ababa",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Ethiopia filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "fk",
+    "name": "Falkland Islands",
+    "continent": "Americas",
+    "capital": "Stanley",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Falkland Islands filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "fo",
+    "name": "Faroe Islands",
+    "continent": "Europe",
+    "capital": "Tórshavn",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Faroe Islands filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "fj",
+    "name": "Fiji",
+    "continent": "Oceania",
+    "capital": "Suva",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Fiji filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "fi",
+    "name": "Finland",
+    "continent": "Europe",
+    "capital": "Helsinki",
+    "difficulty": 1,
+    "kid_story": "A vibrant flag of Finland filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "fr",
+    "name": "France",
+    "continent": "Europe",
+    "capital": "Paris",
+    "difficulty": 1,
+    "kid_story": "Three tall superhero stripes standing proud: ocean blue, cloud white, and cherry red!"
+  },
+  {
+    "code": "gf",
+    "name": "French Guiana",
+    "continent": "Americas",
+    "capital": "Cayenne",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of French Guiana filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "pf",
+    "name": "French Polynesia",
+    "continent": "Oceania",
+    "capital": "Papeetē",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of French Polynesia filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "tf",
+    "name": "French Southern and Antarctic Lands",
+    "continent": "Oceania",
+    "capital": "Port-aux-Français",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of French Southern and Antarctic Lands filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ga",
+    "name": "Gabon",
+    "continent": "Africa",
+    "capital": "Libreville",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Gabon filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "gm",
+    "name": "Gambia",
+    "continent": "Africa",
+    "capital": "Banjul",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Gambia filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ge",
+    "name": "Georgia",
+    "continent": "Asia",
+    "capital": "Tbilisi",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Georgia filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "de",
+    "name": "Germany",
+    "continent": "Europe",
+    "capital": "Berlin",
+    "difficulty": 1,
+    "kid_story": "Three yummy layers of bedtime cake: licorice black, cherry red, and golden honey yellow!"
+  },
+  {
+    "code": "gh",
+    "name": "Ghana",
+    "continent": "Africa",
+    "capital": "Accra",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Ghana filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "gi",
+    "name": "Gibraltar",
+    "continent": "Europe",
+    "capital": "Gibraltar",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Gibraltar filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "gr",
+    "name": "Greece",
+    "continent": "Europe",
+    "capital": "Athens",
+    "difficulty": 1,
+    "kid_story": "Nine waves of the blue sea and white foam with a lucky cross in the corner!"
+  },
+  {
+    "code": "gl",
+    "name": "Greenland",
+    "continent": "Americas",
+    "capital": "Nuuk",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Greenland filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "gd",
+    "name": "Grenada",
+    "continent": "Americas",
+    "capital": "St. George's",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Grenada filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "gp",
+    "name": "Guadeloupe",
+    "continent": "Americas",
+    "capital": "Basse-Terre",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Guadeloupe filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "gu",
+    "name": "Guam",
+    "continent": "Oceania",
+    "capital": "Hagåtña",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Guam filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "gt",
+    "name": "Guatemala",
+    "continent": "Americas",
+    "capital": "Guatemala City",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Guatemala filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "gg",
+    "name": "Guernsey",
+    "continent": "Europe",
+    "capital": "St. Peter Port",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Guernsey filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "gn",
+    "name": "Guinea",
+    "continent": "Africa",
+    "capital": "Conakry",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Guinea filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "gw",
+    "name": "Guinea-Bissau",
+    "continent": "Africa",
+    "capital": "Bissau",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Guinea-Bissau filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "gy",
+    "name": "Guyana",
+    "continent": "Americas",
+    "capital": "Georgetown",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Guyana filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ht",
+    "name": "Haiti",
+    "continent": "Americas",
+    "capital": "Port-au-Prince",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Haiti filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "hm",
+    "name": "Heard Island and McDonald Islands",
+    "continent": "Oceania",
+    "capital": "",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Heard Island and McDonald Islands filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "hn",
+    "name": "Honduras",
+    "continent": "Americas",
+    "capital": "Tegucigalpa",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Honduras filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "hk",
+    "name": "Hong Kong",
+    "continent": "Asia",
+    "capital": "City of Victoria",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Hong Kong filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "hu",
+    "name": "Hungary",
+    "continent": "Europe",
+    "capital": "Budapest",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Hungary filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "is",
+    "name": "Iceland",
+    "continent": "Europe",
+    "capital": "Reykjavik",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Iceland filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "in",
+    "name": "India",
+    "continent": "Asia",
+    "capital": "New Delhi",
+    "difficulty": 1,
+    "kid_story": "A delicious saffron orange, white, and emerald green tricolor with a spinning blue wheel of courage!"
+  },
+  {
+    "code": "id",
+    "name": "Indonesia",
+    "continent": "Asia",
+    "capital": "Jakarta",
+    "difficulty": 1,
+    "kid_story": "A vibrant flag of Indonesia filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ir",
+    "name": "Iran",
+    "continent": "Asia",
+    "capital": "Tehran",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Iran filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "iq",
+    "name": "Iraq",
+    "continent": "Asia",
+    "capital": "Baghdad",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Iraq filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ie",
+    "name": "Ireland",
+    "continent": "Europe",
+    "capital": "Dublin",
+    "difficulty": 1,
+    "kid_story": "A vibrant flag of Ireland filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "im",
+    "name": "Isle of Man",
+    "continent": "Europe",
+    "capital": "Douglas",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Isle of Man filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "il",
+    "name": "Israel",
+    "continent": "Asia",
+    "capital": "Jerusalem",
+    "difficulty": 1,
+    "kid_story": "A vibrant flag of Israel filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "it",
+    "name": "Italy",
+    "continent": "Europe",
+    "capital": "Rome",
+    "difficulty": 1,
+    "kid_story": "A delicious pizza party flag: fresh basil green, mozzarella white, and tomato sauce red!"
+  },
+  {
+    "code": "ci",
+    "name": "Ivory Coast",
+    "continent": "Africa",
+    "capital": "Yamoussoukro",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Ivory Coast filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "jm",
+    "name": "Jamaica",
+    "continent": "Americas",
+    "capital": "Kingston",
+    "difficulty": 1,
+    "kid_story": "A vibrant flag of Jamaica filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "jp",
+    "name": "Japan",
+    "continent": "Asia",
+    "capital": "Tokyo",
+    "difficulty": 1,
+    "kid_story": "A giant strawberry-red morning sun shining bright on snowy white fluffy clouds! Like a warm pancake!"
+  },
+  {
+    "code": "je",
+    "name": "Jersey",
+    "continent": "Europe",
+    "capital": "Saint Helier",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Jersey filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "jo",
+    "name": "Jordan",
+    "continent": "Asia",
+    "capital": "Amman",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Jordan filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "kz",
+    "name": "Kazakhstan",
+    "continent": "Asia",
+    "capital": "Astana",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Kazakhstan filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ke",
+    "name": "Kenya",
+    "continent": "Africa",
+    "capital": "Nairobi",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Kenya filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ki",
+    "name": "Kiribati",
+    "continent": "Oceania",
+    "capital": "South Tarawa",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Kiribati filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "xk",
+    "name": "Kosovo",
+    "continent": "Europe",
+    "capital": "Pristina",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Kosovo filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "kw",
+    "name": "Kuwait",
+    "continent": "Asia",
+    "capital": "Kuwait City",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Kuwait filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "kg",
+    "name": "Kyrgyzstan",
+    "continent": "Asia",
+    "capital": "Bishkek",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Kyrgyzstan filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "la",
+    "name": "Laos",
+    "continent": "Asia",
+    "capital": "Vientiane",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Laos filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "lv",
+    "name": "Latvia",
+    "continent": "Europe",
+    "capital": "Riga",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Latvia filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "lb",
+    "name": "Lebanon",
+    "continent": "Asia",
+    "capital": "Beirut",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Lebanon filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ls",
+    "name": "Lesotho",
+    "continent": "Africa",
+    "capital": "Maseru",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Lesotho filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "lr",
+    "name": "Liberia",
+    "continent": "Africa",
+    "capital": "Monrovia",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Liberia filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ly",
+    "name": "Libya",
+    "continent": "Africa",
+    "capital": "Tripoli",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Libya filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "li",
+    "name": "Liechtenstein",
+    "continent": "Europe",
+    "capital": "Vaduz",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Liechtenstein filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "lt",
+    "name": "Lithuania",
+    "continent": "Europe",
+    "capital": "Vilnius",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Lithuania filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "lu",
+    "name": "Luxembourg",
+    "continent": "Europe",
+    "capital": "Luxembourg",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Luxembourg filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "mo",
+    "name": "Macau",
+    "continent": "Asia",
+    "capital": "",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Macau filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "mg",
+    "name": "Madagascar",
+    "continent": "Africa",
+    "capital": "Antananarivo",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Madagascar filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "mw",
+    "name": "Malawi",
+    "continent": "Africa",
+    "capital": "Lilongwe",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Malawi filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "my",
+    "name": "Malaysia",
+    "continent": "Asia",
+    "capital": "Kuala Lumpur",
+    "difficulty": 1,
+    "kid_story": "A vibrant flag of Malaysia filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "mv",
+    "name": "Maldives",
+    "continent": "Asia",
+    "capital": "Malé",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Maldives filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ml",
+    "name": "Mali",
+    "continent": "Africa",
+    "capital": "Bamako",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Mali filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "mt",
+    "name": "Malta",
+    "continent": "Europe",
+    "capital": "Valletta",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Malta filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "mh",
+    "name": "Marshall Islands",
+    "continent": "Oceania",
+    "capital": "Majuro",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Marshall Islands filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "mq",
+    "name": "Martinique",
+    "continent": "Americas",
+    "capital": "Fort-de-France",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Martinique filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "mr",
+    "name": "Mauritania",
+    "continent": "Africa",
+    "capital": "Nouakchott",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Mauritania filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "mu",
+    "name": "Mauritius",
+    "continent": "Africa",
+    "capital": "Port Louis",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Mauritius filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "yt",
+    "name": "Mayotte",
+    "continent": "Africa",
+    "capital": "Mamoudzou",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Mayotte filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "mx",
+    "name": "Mexico",
+    "continent": "Americas",
+    "capital": "Mexico City",
+    "difficulty": 1,
+    "kid_story": "A brave golden eagle perched on a prickly cactus, holding a snake on green, white, and red stripes!"
+  },
+  {
+    "code": "fm",
+    "name": "Micronesia",
+    "continent": "Oceania",
+    "capital": "Palikir",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Micronesia filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "md",
+    "name": "Moldova",
+    "continent": "Europe",
+    "capital": "Chișinău",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Moldova filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "mc",
+    "name": "Monaco",
+    "continent": "Europe",
+    "capital": "Monaco",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Monaco filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "mn",
+    "name": "Mongolia",
+    "continent": "Asia",
+    "capital": "Ulan Bator",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Mongolia filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "me",
+    "name": "Montenegro",
+    "continent": "Europe",
+    "capital": "Podgorica",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Montenegro filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ms",
+    "name": "Montserrat",
+    "continent": "Americas",
+    "capital": "Plymouth",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Montserrat filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ma",
+    "name": "Morocco",
+    "continent": "Africa",
+    "capital": "Rabat",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Morocco filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "mz",
+    "name": "Mozambique",
+    "continent": "Africa",
+    "capital": "Maputo",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Mozambique filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "mm",
+    "name": "Myanmar",
+    "continent": "Asia",
+    "capital": "Naypyidaw",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Myanmar filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "na",
+    "name": "Namibia",
+    "continent": "Africa",
+    "capital": "Windhoek",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Namibia filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "nr",
+    "name": "Nauru",
+    "continent": "Oceania",
+    "capital": "Yaren",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Nauru filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "np",
+    "name": "Nepal",
+    "continent": "Asia",
+    "capital": "Kathmandu",
+    "difficulty": 1,
+    "kid_story": "A vibrant flag of Nepal filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "nl",
+    "name": "Netherlands",
+    "continent": "Europe",
+    "capital": "Amsterdam",
+    "difficulty": 1,
+    "kid_story": "A royal banner of bright red, pure white, and cobalt blue!"
+  },
+  {
+    "code": "nc",
+    "name": "New Caledonia",
+    "continent": "Oceania",
+    "capital": "Nouméa",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of New Caledonia filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "nz",
+    "name": "New Zealand",
+    "continent": "Oceania",
+    "capital": "Wellington",
+    "difficulty": 1,
+    "kid_story": "A vibrant flag of New Zealand filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ni",
+    "name": "Nicaragua",
+    "continent": "Americas",
+    "capital": "Managua",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Nicaragua filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ne",
+    "name": "Niger",
+    "continent": "Africa",
+    "capital": "Niamey",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Niger filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ng",
+    "name": "Nigeria",
+    "continent": "Africa",
+    "capital": "Abuja",
+    "difficulty": 1,
+    "kid_story": "A vibrant flag of Nigeria filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "nu",
+    "name": "Niue",
+    "continent": "Oceania",
+    "capital": "Alofi",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Niue filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "nf",
+    "name": "Norfolk Island",
+    "continent": "Oceania",
+    "capital": "Kingston",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Norfolk Island filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "kp",
+    "name": "North Korea",
+    "continent": "Asia",
+    "capital": "Pyongyang",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of North Korea filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "mk",
+    "name": "North Macedonia",
+    "continent": "Europe",
+    "capital": "Skopje",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of North Macedonia filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "mp",
+    "name": "Northern Mariana Islands",
+    "continent": "Oceania",
+    "capital": "Saipan",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Northern Mariana Islands filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "no",
+    "name": "Norway",
+    "continent": "Europe",
+    "capital": "Oslo",
+    "difficulty": 1,
+    "kid_story": "A vibrant flag of Norway filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "om",
+    "name": "Oman",
+    "continent": "Asia",
+    "capital": "Muscat",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Oman filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "pk",
+    "name": "Pakistan",
+    "continent": "Asia",
+    "capital": "Islamabad",
+    "difficulty": 1,
+    "kid_story": "A vibrant flag of Pakistan filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "pw",
+    "name": "Palau",
+    "continent": "Oceania",
+    "capital": "Ngerulmud",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Palau filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ps",
+    "name": "Palestine",
+    "continent": "Asia",
+    "capital": "Ramallah",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Palestine filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "pa",
+    "name": "Panama",
+    "continent": "Americas",
+    "capital": "Panama City",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Panama filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "pg",
+    "name": "Papua New Guinea",
+    "continent": "Oceania",
+    "capital": "Port Moresby",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Papua New Guinea filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "py",
+    "name": "Paraguay",
+    "continent": "Americas",
+    "capital": "Asunción",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Paraguay filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "pe",
+    "name": "Peru",
+    "continent": "Americas",
+    "capital": "Lima",
+    "difficulty": 1,
+    "kid_story": "A vibrant flag of Peru filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ph",
+    "name": "Philippines",
+    "continent": "Asia",
+    "capital": "Manila",
+    "difficulty": 1,
+    "kid_story": "A vibrant flag of Philippines filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "pn",
+    "name": "Pitcairn Islands",
+    "continent": "Oceania",
+    "capital": "Adamstown",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Pitcairn Islands filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "pl",
+    "name": "Poland",
+    "continent": "Europe",
+    "capital": "Warsaw",
+    "difficulty": 1,
+    "kid_story": "A vibrant flag of Poland filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "pt",
+    "name": "Portugal",
+    "continent": "Europe",
+    "capital": "Lisbon",
+    "difficulty": 1,
+    "kid_story": "A vibrant flag of Portugal filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "pr",
+    "name": "Puerto Rico",
+    "continent": "Americas",
+    "capital": "San Juan",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Puerto Rico filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "qa",
+    "name": "Qatar",
+    "continent": "Asia",
+    "capital": "Doha",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Qatar filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "cg",
+    "name": "Republic of the Congo",
+    "continent": "Africa",
+    "capital": "Brazzaville",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Republic of the Congo filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ro",
+    "name": "Romania",
+    "continent": "Europe",
+    "capital": "Bucharest",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Romania filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ru",
+    "name": "Russia",
+    "continent": "Europe",
+    "capital": "Moscow",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Russia filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "rw",
+    "name": "Rwanda",
+    "continent": "Africa",
+    "capital": "Kigali",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Rwanda filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "re",
+    "name": "Réunion",
+    "continent": "Africa",
+    "capital": "Saint-Denis",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Réunion filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "bl",
+    "name": "Saint Barthélemy",
+    "continent": "Americas",
+    "capital": "Gustavia",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Saint Barthélemy filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "sh",
+    "name": "Saint Helena, Ascension and Tristan da Cunha",
+    "continent": "Africa",
+    "capital": "Jamestown",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Saint Helena, Ascension and Tristan da Cunha filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "kn",
+    "name": "Saint Kitts and Nevis",
+    "continent": "Americas",
+    "capital": "Basseterre",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Saint Kitts and Nevis filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "lc",
+    "name": "Saint Lucia",
+    "continent": "Americas",
+    "capital": "Castries",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Saint Lucia filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "mf",
+    "name": "Saint Martin",
+    "continent": "Americas",
+    "capital": "Marigot",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Saint Martin filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "pm",
+    "name": "Saint Pierre and Miquelon",
+    "continent": "Americas",
+    "capital": "Saint-Pierre",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Saint Pierre and Miquelon filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "vc",
+    "name": "Saint Vincent and the Grenadines",
+    "continent": "Americas",
+    "capital": "Kingstown",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Saint Vincent and the Grenadines filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ws",
+    "name": "Samoa",
+    "continent": "Oceania",
+    "capital": "Apia",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Samoa filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "sm",
+    "name": "San Marino",
+    "continent": "Europe",
+    "capital": "City of San Marino",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of San Marino filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "sa",
+    "name": "Saudi Arabia",
+    "continent": "Asia",
+    "capital": "Riyadh",
+    "difficulty": 1,
+    "kid_story": "A vibrant flag of Saudi Arabia filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "sn",
+    "name": "Senegal",
+    "continent": "Africa",
+    "capital": "Dakar",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Senegal filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "rs",
+    "name": "Serbia",
+    "continent": "Europe",
+    "capital": "Belgrade",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Serbia filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "sc",
+    "name": "Seychelles",
+    "continent": "Africa",
+    "capital": "Victoria",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Seychelles filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "sl",
+    "name": "Sierra Leone",
+    "continent": "Africa",
+    "capital": "Freetown",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Sierra Leone filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "sg",
+    "name": "Singapore",
+    "continent": "Asia",
+    "capital": "Singapore",
+    "difficulty": 1,
+    "kid_story": "A vibrant flag of Singapore filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "sx",
+    "name": "Sint Maarten",
+    "continent": "Americas",
+    "capital": "Philipsburg",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Sint Maarten filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "sk",
+    "name": "Slovakia",
+    "continent": "Europe",
+    "capital": "Bratislava",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Slovakia filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "si",
+    "name": "Slovenia",
+    "continent": "Europe",
+    "capital": "Ljubljana",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Slovenia filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "sb",
+    "name": "Solomon Islands",
+    "continent": "Oceania",
+    "capital": "Honiara",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Solomon Islands filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "so",
+    "name": "Somalia",
+    "continent": "Africa",
+    "capital": "Mogadishu",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Somalia filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "za",
+    "name": "South Africa",
+    "continent": "Africa",
+    "capital": "Pretoria",
+    "difficulty": 1,
+    "kid_story": "A super fast zooming green roller coaster 'Y' shape surrounded by bright rainbow colors!"
+  },
+  {
+    "code": "gs",
+    "name": "South Georgia",
+    "continent": "Oceania",
+    "capital": "King Edward Point",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of South Georgia filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "kr",
+    "name": "South Korea",
+    "continent": "Asia",
+    "capital": "Seoul",
+    "difficulty": 1,
+    "kid_story": "A mystical blue and red spinning swirl surrounded by four ancient secret ninja sticks!"
+  },
+  {
+    "code": "ss",
+    "name": "South Sudan",
+    "continent": "Africa",
+    "capital": "Juba",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of South Sudan filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "es",
+    "name": "Spain",
+    "continent": "Europe",
+    "capital": "Madrid",
+    "difficulty": 1,
+    "kid_story": "A warm sunrise yellow sandwiched between two bright red strawberries with a royal castle crown!"
+  },
+  {
+    "code": "lk",
+    "name": "Sri Lanka",
+    "continent": "Asia",
+    "capital": "Sri Jayawardenepura Kotte",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Sri Lanka filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "sd",
+    "name": "Sudan",
+    "continent": "Africa",
+    "capital": "Khartoum",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Sudan filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "sr",
+    "name": "Suriname",
+    "continent": "Americas",
+    "capital": "Paramaribo",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Suriname filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "sj",
+    "name": "Svalbard and Jan Mayen",
+    "continent": "Europe",
+    "capital": "Longyearbyen",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Svalbard and Jan Mayen filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "se",
+    "name": "Sweden",
+    "continent": "Europe",
+    "capital": "Stockholm",
+    "difficulty": 1,
+    "kid_story": "A golden sunshine cross sailing across a clear Scandinavian blue lake!"
+  },
+  {
+    "code": "ch",
+    "name": "Switzerland",
+    "continent": "Europe",
+    "capital": "Bern",
+    "difficulty": 1,
+    "kid_story": "A bright red superhero shield with a friendly white first-aid plus sign in the middle!"
+  },
+  {
+    "code": "sy",
+    "name": "Syria",
+    "continent": "Asia",
+    "capital": "Damascus",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Syria filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "st",
+    "name": "São Tomé and Príncipe",
+    "continent": "Africa",
+    "capital": "São Tomé",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of São Tomé and Príncipe filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "tw",
+    "name": "Taiwan",
+    "continent": "Asia",
+    "capital": "Taipei",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Taiwan filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "tj",
+    "name": "Tajikistan",
+    "continent": "Asia",
+    "capital": "Dushanbe",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Tajikistan filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "tz",
+    "name": "Tanzania",
+    "continent": "Africa",
+    "capital": "Dodoma",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Tanzania filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "th",
+    "name": "Thailand",
+    "continent": "Asia",
+    "capital": "Bangkok",
+    "difficulty": 1,
+    "kid_story": "A vibrant flag of Thailand filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "tl",
+    "name": "Timor-Leste",
+    "continent": "Asia",
+    "capital": "Dili",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Timor-Leste filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "tg",
+    "name": "Togo",
+    "continent": "Africa",
+    "capital": "Lomé",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Togo filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "tk",
+    "name": "Tokelau",
+    "continent": "Oceania",
+    "capital": "Fakaofo",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Tokelau filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "to",
+    "name": "Tonga",
+    "continent": "Oceania",
+    "capital": "Nuku'alofa",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Tonga filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "tt",
+    "name": "Trinidad and Tobago",
+    "continent": "Americas",
+    "capital": "Port of Spain",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Trinidad and Tobago filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "tn",
+    "name": "Tunisia",
+    "continent": "Africa",
+    "capital": "Tunis",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Tunisia filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "tr",
+    "name": "Turkey",
+    "continent": "Europe/Asia",
+    "capital": "Ankara",
+    "difficulty": 1,
+    "kid_story": "A vibrant flag of Turkey filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "tm",
+    "name": "Turkmenistan",
+    "continent": "Asia",
+    "capital": "Ashgabat",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Turkmenistan filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "tc",
+    "name": "Turks and Caicos Islands",
+    "continent": "Americas",
+    "capital": "Cockburn Town",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Turks and Caicos Islands filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "tv",
+    "name": "Tuvalu",
+    "continent": "Oceania",
+    "capital": "Funafuti",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Tuvalu filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ug",
+    "name": "Uganda",
+    "continent": "Africa",
+    "capital": "Kampala",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Uganda filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ua",
+    "name": "Ukraine",
+    "continent": "Europe",
+    "capital": "Kyiv",
+    "difficulty": 1,
+    "kid_story": "A vibrant flag of Ukraine filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ae",
+    "name": "United Arab Emirates",
+    "continent": "Asia",
+    "capital": "Abu Dhabi",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of United Arab Emirates filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "gb",
+    "name": "United Kingdom",
+    "continent": "Europe",
+    "capital": "London",
+    "difficulty": 1,
+    "kid_story": "A cool royal criss-cross puzzle of red and white bridges over a deep ocean blue!"
+  },
+  {
+    "code": "us",
+    "name": "United States",
+    "continent": "Americas",
+    "capital": "Washington, D.C.",
+    "difficulty": 1,
+    "kid_story": "Fifty twinkling star stickers in a night sky corner next to thirteen yummy candy cane stripes!"
+  },
+  {
+    "code": "um",
+    "name": "United States Minor Outlying Islands",
+    "continent": "Americas",
+    "capital": "",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of United States Minor Outlying Islands filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "vi",
+    "name": "United States Virgin Islands",
+    "continent": "Americas",
+    "capital": "Charlotte Amalie",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of United States Virgin Islands filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "uy",
+    "name": "Uruguay",
+    "continent": "Americas",
+    "capital": "Montevideo",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Uruguay filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "uz",
+    "name": "Uzbekistan",
+    "continent": "Asia",
+    "capital": "Tashkent",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Uzbekistan filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "vu",
+    "name": "Vanuatu",
+    "continent": "Oceania",
+    "capital": "Port Vila",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Vanuatu filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "va",
+    "name": "Vatican City",
+    "continent": "Europe",
+    "capital": "Vatican City",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Vatican City filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ve",
+    "name": "Venezuela",
+    "continent": "Americas",
+    "capital": "Caracas",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Venezuela filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "vn",
+    "name": "Vietnam",
+    "continent": "Asia",
+    "capital": "Hanoi",
+    "difficulty": 1,
+    "kid_story": "A vibrant flag of Vietnam filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "wf",
+    "name": "Wallis and Futuna",
+    "continent": "Oceania",
+    "capital": "Mata-Utu",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Wallis and Futuna filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "eh",
+    "name": "Western Sahara",
+    "continent": "Africa",
+    "capital": "El Aaiún",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Western Sahara filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ye",
+    "name": "Yemen",
+    "continent": "Asia",
+    "capital": "Sana'a",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Yemen filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "zm",
+    "name": "Zambia",
+    "continent": "Africa",
+    "capital": "Lusaka",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Zambia filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "zw",
+    "name": "Zimbabwe",
+    "continent": "Africa",
+    "capital": "Harare",
+    "difficulty": 2,
+    "kid_story": "A vibrant flag of Zimbabwe filled with colorful stripes, emblems, and friendly shapes to discover!"
+  },
+  {
+    "code": "ax",
+    "name": "Åland Islands",
+    "continent": "Europe",
+    "capital": "Mariehamn",
+    "difficulty": 3,
+    "kid_story": "A vibrant flag of Åland Islands filled with colorful stripes, emblems, and friendly shapes to discover!"
+  }
+]

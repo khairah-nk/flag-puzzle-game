@@ -1,0 +1,461 @@
+[
+  {
+    "code": "us_al",
+    "name": "Alabama",
+    "capital": "Montgomery",
+    "continent": "North America",
+    "nickname": "Yellowhammer State",
+    "kid_story": "A big bold red 'X' cross shining bright on pure snowy white, like a giant game of tic-tac-toe!",
+    "difficulty": 1
+  },
+  {
+    "code": "us_ak",
+    "name": "Alaska",
+    "capital": "Juneau",
+    "continent": "North America",
+    "nickname": "The Last Frontier",
+    "kid_story": "Eight twinkling golden stars in a deep dark midnight-blue sky forming the Big Dipper constellation!",
+    "difficulty": 1
+  },
+  {
+    "code": "us_az",
+    "name": "Arizona",
+    "capital": "Phoenix",
+    "continent": "North America",
+    "nickname": "Grand Canyon State",
+    "kid_story": "A glowing copper star rising up with thirteen warm red and yellow sunrise rays shining across the desert!",
+    "difficulty": 1
+  },
+  {
+    "code": "us_ar",
+    "name": "Arkansas",
+    "capital": "Little Rock",
+    "continent": "North America",
+    "nickname": "The Natural State",
+    "kid_story": "A sparkling white diamond holding blue stars on a bright red blanket, like a treasure box!",
+    "difficulty": 2
+  },
+  {
+    "code": "us_ca",
+    "name": "California",
+    "capital": "Sacramento",
+    "continent": "North America",
+    "nickname": "The Golden State",
+    "kid_story": "A friendly giant brown grizzly bear strolling across a grassy hill under a bright red star!",
+    "difficulty": 1
+  },
+  {
+    "code": "us_co",
+    "name": "Colorado",
+    "capital": "Denver",
+    "continent": "North America",
+    "nickname": "Centennial State",
+    "kid_story": "A cheerful bright red letter 'C' hugging a warm golden honey-drop sunshine inside snowy blue stripes!",
+    "difficulty": 1
+  },
+  {
+    "code": "us_ct",
+    "name": "Connecticut",
+    "capital": "Hartford",
+    "continent": "North America",
+    "nickname": "Constitution State",
+    "kid_story": "Three yummy green grapevines bearing sweet juicy grapes on a silver royal shield!",
+    "difficulty": 2
+  },
+  {
+    "code": "us_de",
+    "name": "Delaware",
+    "capital": "Dover",
+    "continent": "North America",
+    "nickname": "The First State",
+    "kid_story": "A cozy colonial blue flag with a golden diamond holding a farmer, a sailor, and an ox!",
+    "difficulty": 2
+  },
+  {
+    "code": "us_fl",
+    "name": "Florida",
+    "capital": "Tallahassee",
+    "continent": "North America",
+    "nickname": "Sunshine State",
+    "kid_story": "A bold red saltire cross framing a sunny golden seal of tall green sabal palm trees and blooming flowers!",
+    "difficulty": 1
+  },
+  {
+    "code": "us_ga",
+    "name": "Georgia",
+    "capital": "Atlanta",
+    "continent": "North America",
+    "nickname": "Peach State",
+    "kid_story": "Three bold candy stripes of red and white with a blue corner of thirteen stars protecting the arch of wisdom!",
+    "difficulty": 2
+  },
+  {
+    "code": "us_hi",
+    "name": "Hawaii",
+    "capital": "Honolulu",
+    "continent": "North America",
+    "nickname": "Aloha State",
+    "kid_story": "Eight ocean stripes of red, white, and blue for the Hawaiian islands with a royal Union Jack corner!",
+    "difficulty": 1
+  },
+  {
+    "code": "us_id",
+    "name": "Idaho",
+    "capital": "Boise",
+    "continent": "North America",
+    "nickname": "Gem State",
+    "kid_story": "A brave gold-mining explorer and lady of liberty by snowy mountains and a blue river!",
+    "difficulty": 2
+  },
+  {
+    "code": "us_il",
+    "name": "Illinois",
+    "capital": "Springfield",
+    "continent": "North America",
+    "nickname": "Prairie State",
+    "kid_story": "A proud bald eagle perched on a rock holding a red, white, and blue shield of liberty on snowy white!",
+    "difficulty": 2
+  },
+  {
+    "code": "us_in",
+    "name": "Indiana",
+    "capital": "Indianapolis",
+    "continent": "North America",
+    "nickname": "Hoosier State",
+    "kid_story": "A blazing golden torch of freedom shining bright with nineteen stars in a royal midnight sky!",
+    "difficulty": 1
+  },
+  {
+    "code": "us_ia",
+    "name": "Iowa",
+    "capital": "Des Moines",
+    "continent": "North America",
+    "nickname": "Hawkeye State",
+    "kid_story": "Three vertical stripes of blue, white, and red with a majestic soaring eagle carrying blue ribbons!",
+    "difficulty": 2
+  },
+  {
+    "code": "us_ks",
+    "name": "Kansas",
+    "capital": "Topeka",
+    "continent": "North America",
+    "nickname": "Sunflower State",
+    "kid_story": "A happy bright yellow sunflower blossoming above a sunrise scene on deep navy blue!",
+    "difficulty": 2
+  },
+  {
+    "code": "us_ky",
+    "name": "Kentucky",
+    "capital": "Frankfort",
+    "continent": "North America",
+    "nickname": "Bluegrass State",
+    "kid_story": "A buckskin pioneer and a gentleman in a suit shaking hands with goldenrod flowers smiling below!",
+    "difficulty": 2
+  },
+  {
+    "code": "us_la",
+    "name": "Louisiana",
+    "capital": "Baton Rouge",
+    "continent": "North America",
+    "nickname": "Pelican State",
+    "kid_story": "A gentle mother pelican bird with her wings spread caring for her three cute fluffy chicks in a nest!",
+    "difficulty": 1
+  },
+  {
+    "code": "us_me",
+    "name": "Maine",
+    "capital": "Augusta",
+    "continent": "North America",
+    "nickname": "Pine Tree State",
+    "kid_story": "A tall green pine tree guarded by a moose resting in a meadow with a sailor and farmer!",
+    "difficulty": 2
+  },
+  {
+    "code": "us_md",
+    "name": "Maryland",
+    "capital": "Annapolis",
+    "continent": "North America",
+    "nickname": "Old Line State",
+    "kid_story": "A colorful royal checkerboard puzzle of golden-black heraldic bars and red-white cross bottony!",
+    "difficulty": 1
+  },
+  {
+    "code": "us_ma",
+    "name": "Massachusetts",
+    "capital": "Boston",
+    "continent": "North America",
+    "nickname": "Bay State",
+    "kid_story": "A blue shield of peace on crisp white with a golden arm holding a saber defending freedom!",
+    "difficulty": 2
+  },
+  {
+    "code": "us_mi",
+    "name": "Michigan",
+    "capital": "Lansing",
+    "continent": "North America",
+    "nickname": "Great Lakes State",
+    "kid_story": "A friendly tall elk and a big moose standing guard beside a sun rising over the blue Great Lakes!",
+    "difficulty": 2
+  },
+  {
+    "code": "us_mn",
+    "name": "Minnesota",
+    "capital": "Saint Paul",
+    "continent": "North America",
+    "nickname": "North Star State",
+    "kid_story": "A sleek modern shape of the North Star shining bright over blue waters and peaceful skies!",
+    "difficulty": 1
+  },
+  {
+    "code": "us_ms",
+    "name": "Mississippi",
+    "capital": "Jackson",
+    "continent": "North America",
+    "nickname": "Magnolia State",
+    "kid_story": "A beautiful white blooming magnolia flower surrounded by twenty-one golden stars on red and blue bars!",
+    "difficulty": 1
+  },
+  {
+    "code": "us_mo",
+    "name": "Missouri",
+    "capital": "Jefferson City",
+    "continent": "North America",
+    "nickname": "Show Me State",
+    "kid_story": "Red, white, and blue stripes guarded by two strong brown bears holding a circle of twenty-four stars!",
+    "difficulty": 2
+  },
+  {
+    "code": "us_mt",
+    "name": "Montana",
+    "capital": "Helena",
+    "continent": "North America",
+    "nickname": "Treasure State",
+    "kid_story": "Tall rocky mountains, rolling green hills, and roaring waterfalls under bright blue skies!",
+    "difficulty": 2
+  },
+  {
+    "code": "us_ne",
+    "name": "Nebraska",
+    "capital": "Lincoln",
+    "continent": "North America",
+    "nickname": "Cornhusker State",
+    "kid_story": "A hardworking blacksmith by his anvil with a chugging steam train and paddlewheel riverboat!",
+    "difficulty": 2
+  },
+  {
+    "code": "us_nv",
+    "name": "Nevada",
+    "capital": "Carson City",
+    "continent": "North America",
+    "nickname": "Silver State",
+    "kid_story": "A glittering silver star nestled between friendly green sagebrush branches in a midnight sky corner!",
+    "difficulty": 2
+  },
+  {
+    "code": "us_nh",
+    "name": "New Hampshire",
+    "capital": "Concord",
+    "continent": "North America",
+    "nickname": "Granite State",
+    "kid_story": "A historic wooden sailing ship resting by granite rocks surrounded by a golden laurel wreath of stars!",
+    "difficulty": 2
+  },
+  {
+    "code": "us_nj",
+    "name": "New Jersey",
+    "capital": "Trenton",
+    "continent": "North America",
+    "nickname": "Garden State",
+    "kid_story": "A warm creamy jersey-buff flag with goddesses of liberty and agriculture holding ripe harvest baskets!",
+    "difficulty": 2
+  },
+  {
+    "code": "us_nm",
+    "name": "New Mexico",
+    "capital": "Santa Fe",
+    "continent": "North America",
+    "nickname": "Land of Enchantment",
+    "kid_story": "An ancient bright red Zia sun symbol with four sets of rays shining over a warm golden-yellow canvas!",
+    "difficulty": 1
+  },
+  {
+    "code": "us_ny",
+    "name": "New York",
+    "capital": "Albany",
+    "continent": "North America",
+    "nickname": "Empire State",
+    "kid_story": "Lady Liberty with her cap of freedom and Justice with her balance scales smiling by the Hudson River!",
+    "difficulty": 2
+  },
+  {
+    "code": "us_nc",
+    "name": "North Carolina",
+    "capital": "Raleigh",
+    "continent": "North America",
+    "nickname": "Tar Heel State",
+    "kid_story": "A bold blue side bar holding a glowing white star flanked by 'N' and 'C' next to red and white stripes!",
+    "difficulty": 1
+  },
+  {
+    "code": "us_nd",
+    "name": "North Dakota",
+    "capital": "Bismarck",
+    "continent": "North America",
+    "nickname": "Peace Garden State",
+    "kid_story": "A noble bald eagle spreading wide wings clutching arrows and an olive branch of peace!",
+    "difficulty": 2
+  },
+  {
+    "code": "us_oh",
+    "name": "Ohio",
+    "capital": "Columbus",
+    "continent": "North America",
+    "nickname": "Buckeye State",
+    "kid_story": "The only swallowtail flag in the country! A buckeye circle with seventeen stars and zooming stripes!",
+    "difficulty": 1
+  },
+  {
+    "code": "us_ok",
+    "name": "Oklahoma",
+    "capital": "Oklahoma City",
+    "continent": "North America",
+    "nickname": "Sooner State",
+    "kid_story": "A traditional Osage buffalo-skin shield decorated with eagle feathers and an olive peace pipe!",
+    "difficulty": 1
+  },
+  {
+    "code": "us_or",
+    "name": "Oregon",
+    "capital": "Salem",
+    "continent": "North America",
+    "nickname": "Beaver State",
+    "kid_story": "Golden covered wagons heading west under mountains and thirty-three stars on royal navy blue!",
+    "difficulty": 2
+  },
+  {
+    "code": "us_pa",
+    "name": "Pennsylvania",
+    "capital": "Harrisburg",
+    "continent": "North America",
+    "nickname": "Keystone State",
+    "kid_story": "Two beautiful black draft horses standing on their hind legs guarding a golden keystone shield!",
+    "difficulty": 2
+  },
+  {
+    "code": "us_ri",
+    "name": "Rhode Island",
+    "capital": "Providence",
+    "continent": "North America",
+    "nickname": "Ocean State",
+    "kid_story": "A gleaming golden anchor of hope surrounded by thirteen golden stars on a clean snowy white banner!",
+    "difficulty": 1
+  },
+  {
+    "code": "us_sc",
+    "name": "South Carolina",
+    "capital": "Columbia",
+    "continent": "North America",
+    "nickname": "Palmetto State",
+    "kid_story": "A smiling white crescent moon shining next to a tall tropical palmetto palm tree on indigo blue!",
+    "difficulty": 1
+  },
+  {
+    "code": "us_sd",
+    "name": "South Dakota",
+    "capital": "Pierre",
+    "continent": "North America",
+    "nickname": "Mount Rushmore State",
+    "kid_story": "A blazing golden sun sending warm triangular rays across a clear sky-blue field!",
+    "difficulty": 2
+  },
+  {
+    "code": "us_tn",
+    "name": "Tennessee",
+    "capital": "Nashville",
+    "continent": "North America",
+    "nickname": "Volunteer State",
+    "kid_story": "A bright crimson flag with three white stars spinning together inside a blue circle of unity!",
+    "difficulty": 1
+  },
+  {
+    "code": "us_tx",
+    "name": "Texas",
+    "capital": "Austin",
+    "continent": "North America",
+    "nickname": "The Lone Star State",
+    "kid_story": "The famous Lone Star flag! A giant brilliant white star in deep blue with bold white and red bars!",
+    "difficulty": 1
+  },
+  {
+    "code": "us_ut",
+    "name": "Utah",
+    "capital": "Salt Lake City",
+    "continent": "North America",
+    "nickname": "Beehive State",
+    "kid_story": "A golden beehive of friendly busy bees inside a white star on bold blue, white, and red mountain stripes!",
+    "difficulty": 1
+  },
+  {
+    "code": "us_vt",
+    "name": "Vermont",
+    "capital": "Montpelier",
+    "continent": "North America",
+    "nickname": "Green Mountain State",
+    "kid_story": "A majestic tall green pine tree with golden wheat sheaves and a cow resting in green pastures!",
+    "difficulty": 2
+  },
+  {
+    "code": "us_va",
+    "name": "Virginia",
+    "capital": "Richmond",
+    "continent": "North America",
+    "nickname": "Old Dominion",
+    "kid_story": "Virtus dressed like an ancient hero holding a spear of bravery with a red wreath of persimmons!",
+    "difficulty": 2
+  },
+  {
+    "code": "us_wa",
+    "name": "Washington",
+    "capital": "Olympia",
+    "continent": "North America",
+    "nickname": "Evergreen State",
+    "kid_story": "A lush forest-green flag holding a historic portrait of George Washington inside a golden ring!",
+    "difficulty": 1
+  },
+  {
+    "code": "us_wv",
+    "name": "West Virginia",
+    "capital": "Charleston",
+    "continent": "North America",
+    "nickname": "Mountain State",
+    "kid_story": "Two brave mountaineers resting by a giant stone of freedom framed by rhododendron flower garlands!",
+    "difficulty": 2
+  },
+  {
+    "code": "us_wi",
+    "name": "Wisconsin",
+    "capital": "Madison",
+    "continent": "North America",
+    "nickname": "Badger State",
+    "kid_story": "A clever little badger sitting atop a golden horn of plenty with a hardworking miner and sailor!",
+    "difficulty": 2
+  },
+  {
+    "code": "us_wy",
+    "name": "Wyoming",
+    "capital": "Cheyenne",
+    "continent": "North America",
+    "nickname": "Equality State",
+    "kid_story": "A proud white silhouette of an American buffalo bison standing tall on deep navy blue and red borders!",
+    "difficulty": 1
+  },
+  {
+    "code": "us_us",
+    "name": "United States (National Flag)",
+    "capital": "Washington, D.C.",
+    "continent": "North America",
+    "nickname": "Old Glory",
+    "kid_story": "The Stars and Stripes! Fifty twinkling white star stickers in a night sky corner next to thirteen yummy candy cane stripes!",
+    "difficulty": 1
+  }
+]

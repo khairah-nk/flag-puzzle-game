@@ -1,0 +1,138 @@
+[
+  {
+    "code": "my_jhr",
+    "name": "Johor",
+    "capital": "Johor Bahru",
+    "continent": "Malaysia (State Edition)",
+    "difficulty": 1,
+    "kid_story": "A royal midnight-blue flag with a bright red canton holding a white crescent moon and star of courage!"
+  },
+  {
+    "code": "my_kdh",
+    "name": "Kedah",
+    "capital": "Alor Setar",
+    "continent": "Malaysia (State Edition)",
+    "difficulty": 1,
+    "kid_story": "A brave red flag with a golden shield, a yellow crescent, and a ring of rice stalks for the rice bowl of Malaysia!"
+  },
+  {
+    "code": "my_ktn",
+    "name": "Kelantan",
+    "capital": "Kota Bharu",
+    "continent": "Malaysia (State Edition)",
+    "difficulty": 1,
+    "kid_story": "A bright cherry-red banner with a white royal crescent, star, and two speared daggers of royal honor!"
+  },
+  {
+    "code": "my_mlk",
+    "name": "Melaka",
+    "capital": "Bandar Melaka",
+    "continent": "Malaysia (State Edition)",
+    "difficulty": 1,
+    "kid_story": "Top blue, bottom red, and a bright yellow crescent and star like a smiling moon over historic Melaka!"
+  },
+  {
+    "code": "my_nsn",
+    "name": "Negeri Sembilan",
+    "capital": "Seremban",
+    "continent": "Malaysia (State Edition)",
+    "difficulty": 1,
+    "kid_story": "A sunny yellow flag with a diagonal corner split into royal black and brave red triangles!"
+  },
+  {
+    "code": "my_phg",
+    "name": "Pahang",
+    "capital": "Kuantan",
+    "continent": "Malaysia (State Edition)",
+    "difficulty": 1,
+    "kid_story": "Two bold horizontal halves: snowy pure white on top and majestic charcoal black on bottom!"
+  },
+  {
+    "code": "my_prk",
+    "name": "Perak",
+    "capital": "Ipoh",
+    "continent": "Malaysia (State Edition)",
+    "difficulty": 1,
+    "kid_story": "Three royal tri-stripes: white, yellow, and black representing the Sultan, Raja Muda, and Raja Di-Hilir!"
+  },
+  {
+    "code": "my_pls",
+    "name": "Perlis",
+    "capital": "Kangar",
+    "continent": "Malaysia (State Edition)",
+    "difficulty": 1,
+    "kid_story": "Two joyful horizontal stripes: bright sunflower yellow on top and deep sea-blue on bottom!"
+  },
+  {
+    "code": "my_png",
+    "name": "Pulau Pinang",
+    "capital": "George Town",
+    "continent": "Malaysia (State Edition)",
+    "difficulty": 1,
+    "kid_story": "Three ocean stripes (cyan, white, yellow) with a tropical green betel nut palm tree right in the middle!"
+  },
+  {
+    "code": "my_sbh",
+    "name": "Sabah",
+    "capital": "Kota Kinabalu",
+    "continent": "Malaysia (State Edition)",
+    "difficulty": 1,
+    "kid_story": "Zircon blue, white, and chilli red stripes with a silhouetted royal silhouette of majestic Mount Kinabalu!"
+  },
+  {
+    "code": "my_swk",
+    "name": "Sarawak",
+    "capital": "Kuching",
+    "continent": "Malaysia (State Edition)",
+    "difficulty": 1,
+    "kid_story": "Golden yellow field with red and black diagonal cross-stripes and a shining nine-pointed yellow star!"
+  },
+  {
+    "code": "my_sgr",
+    "name": "Selangor",
+    "capital": "Shah Alam",
+    "continent": "Malaysia (State Edition)",
+    "difficulty": 1,
+    "kid_story": "Four checkered quadrants of yellow and red, with a bright white crescent and five-pointed star of peace!"
+  },
+  {
+    "code": "my_trg",
+    "name": "Terengganu",
+    "capital": "Kuala Terengganu",
+    "continent": "Malaysia (State Edition)",
+    "difficulty": 1,
+    "kid_story": "A snowy white border framing a deep black night sky holding a shiny white crescent moon and star!"
+  },
+  {
+    "code": "my_kul",
+    "name": "Kuala Lumpur",
+    "capital": "Kuala Lumpur",
+    "continent": "Malaysia (State Edition)",
+    "difficulty": 1,
+    "kid_story": "Bold red, white, and blue stripes with a golden fourteen-pointed star and crescent glowing over the twin towers city!"
+  },
+  {
+    "code": "my_pjy",
+    "name": "Putrajaya",
+    "capital": "Putrajaya",
+    "continent": "Malaysia (State Edition)",
+    "difficulty": 1,
+    "kid_story": "Turquoise blue sides framing a golden yellow center with the Malaysian royal crest and golden crescent star!"
+  },
+  {
+    "code": "my_lbn",
+    "name": "Labuan",
+    "capital": "Victoria",
+    "continent": "Malaysia (State Edition)",
+    "difficulty": 1,
+    "kid_story": "Three bold horizontal bars of red, white, and blue with a glowing golden crescent moon and fourteen-pointed star!"
+  },
+  {
+    "code": "my_msia",
+    "name": "Malaysia (Jalur Gemilang)",
+    "capital": "Kuala Lumpur",
+    "continent": "Malaysia (State Edition)",
+    "difficulty": 1,
+    "kid_story": "The glorious Jalur Gemilang! 14 red and white stripes of unity with a royal blue canton and golden crescent and 14-pointed star!"
+  }
+]
