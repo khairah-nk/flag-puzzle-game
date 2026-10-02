@@ -45,7 +45,7 @@ st.set_page_config(
     page_title="Vexillo — Flag Puzzle Game & Explorer",
     page_icon="🚩",
     layout="wide",
-    initial_sidebar_state="auto"
+    initial_sidebar_state="expanded"
 )
 
 # Load and inject custom styling
@@ -434,6 +434,17 @@ st.markdown(f"""
         section[data-testid="stSidebar"] {{
             width: 300px !important;
             min-width: 300px !important;
+        }}
+    }}
+    @media (max-width: 768px) {{
+        section[data-testid="stSidebar"] {{
+            transform: none !important;
+            position: fixed !important;
+            top: 0 !important;
+            bottom: 0 !important;
+            left: 0 !important;
+            z-index: 999999 !important;
+            box-shadow: 4px 0 25px rgba(0, 0, 0, 0.85) !important;
         }}
     }}
 </style>
