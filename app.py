@@ -174,7 +174,7 @@ sidebar_visibility_css = "" if st.session_state.show_sidebar else """
     }
 """
 
-container_max_w = "1340px" if st.session_state.current_page == "explorer" else "1020px"
+container_max_w = "1400px" if st.session_state.current_page == "explorer" else "1120px"
 
 st.markdown(f"""
 <style>
@@ -446,6 +446,18 @@ st.markdown(f"""
             z-index: 999999 !important;
             box-shadow: 4px 0 25px rgba(0, 0, 0, 0.85) !important;
         }}
+        [data-testid="stMain"],
+        section.main {{
+            margin-left: 0 !important;
+            width: 100% !important;
+            max-width: 100% !important;
+        }}
+    }}
+    iframe[title="st.iframe"] {{
+        width: 100% !important;
+        max-width: 100% !important;
+        border: none !important;
+        display: block !important;
     }}
 </style>
 """, unsafe_allow_html=True)
@@ -688,17 +700,17 @@ else:
     st.markdown(f"""
         <div style="text-align: center; margin-bottom: 2px;">
             <span class="edition-pill">{edition_badge}</span>
-            <h1 style="font-size: 1.7rem; font-weight: 800; margin: 0; color: #F8FAFC; letter-spacing: -0.02em;">
+            <h1 style="font-size: clamp(1.35rem, 2.5vw, 1.85rem); font-weight: 800; margin: 0; color: #F8FAFC; letter-spacing: -0.02em;">
                 {country_name}
             </h1>
-            <p style="color: #94A3B8; font-size: 0.82rem; margin: 0;">
+            <p style="color: #94A3B8; font-size: clamp(0.74rem, 1.2vw, 0.84rem); margin: 0;">
                 {country_data.get('capital', '')} • {st.session_state.num_pieces} Pieces • Drag & Drop to Solve
             </p>
         </div>
     """, unsafe_allow_html=True)
 
     # PUZZLE BOARD WITH DIRECTLY CENTERED SIDE ARROWS
-    board_height = 475 if is_kids else 460
+    board_height = 560 if is_kids else 530
     board_html = render_puzzle_board(
         country=country_data,
         pieces_b64=pieces_b64,

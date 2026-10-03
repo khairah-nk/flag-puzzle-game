@@ -98,7 +98,7 @@ def render_puzzle_board(
                ======================================================== */
             .puzzle-toolbar {{
                 width: 100%;
-                max-width: 540px;
+                max-width: min(100%, 640px);
                 display: flex;
                 align-items: center;
                 justify-content: space-between;
@@ -106,22 +106,23 @@ def render_puzzle_board(
                 background: linear-gradient(135deg, rgba(30, 41, 59, 0.75) 0%, rgba(15, 23, 42, 0.85) 100%);
                 border: 1px solid rgba(255, 255, 255, 0.1);
                 border-radius: 9999px;
-                padding: 4px 12px 4px 5px;
-                margin-bottom: 6px;
+                padding: 4px 14px 4px 5px;
+                margin-bottom: 8px;
                 box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
                 backdrop-filter: blur(8px);
                 -webkit-backdrop-filter: blur(8px);
+                box-sizing: border-box;
             }}
 
-            /* Compact Target Flag Reference Preview */
+            /* Compact Target Flag Reference Preview - SLIGHTLY BIGGER AS REQUESTED */
             .target-flag-card {{
                 display: inline-flex;
                 align-items: center;
-                gap: 7px;
-                background: rgba(15, 23, 42, 0.75);
-                border: 1.5px solid rgba(251, 191, 36, 0.4);
+                gap: 8px;
+                background: rgba(15, 23, 42, 0.8);
+                border: 1.5px solid rgba(251, 191, 36, 0.5);
                 border-radius: 9999px;
-                padding: 3px 10px 3px 3px;
+                padding: 3px 12px 3px 3px;
                 cursor: pointer;
                 transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
                 flex-shrink: 0;
@@ -129,27 +130,28 @@ def render_puzzle_board(
             }}
 
             .target-flag-card:hover {{
-                transform: translateY(-1px) scale(1.02);
+                transform: translateY(-1px) scale(1.03);
                 border-color: #FBBF24;
-                box-shadow: 0 3px 10px rgba(251, 191, 36, 0.3);
+                box-shadow: 0 4px 14px rgba(251, 191, 36, 0.4);
             }}
 
             .target-flag-thumb {{
-                width: 36px;
-                height: 24px;
+                width: 52px;
+                height: 34px;
                 object-fit: cover;
                 background: rgba(0, 0, 0, 0.4);
-                border-radius: 4px;
-                border: 1px solid rgba(255, 255, 255, 0.3);
+                border-radius: 6px;
+                border: 1.5px solid rgba(255, 255, 255, 0.35);
                 display: block;
                 flex-shrink: 0;
+                box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
             }}
 
             .target-flag-label {{
                 font-family: var(--font-display);
                 color: #FBBF24;
-                font-weight: 700;
-                font-size: 0.76rem;
+                font-weight: 800;
+                font-size: 0.82rem;
                 letter-spacing: 0.02em;
                 white-space: nowrap;
                 user-select: none;
@@ -224,24 +226,26 @@ def render_puzzle_board(
             .arena-row {{
                 position: relative;
                 width: 100%;
-                max-width: 580px;
+                max-width: min(100%, 760px);
                 display: flex;
                 align-items: center;
                 justify-content: center;
-                gap: 12px;
-                margin: 2px 0 6px 0;
+                gap: clamp(8px, 2vw, 18px);
+                margin: 2px 0 8px 0;
+                box-sizing: border-box;
+                padding: 0 2px;
             }}
 
             .nav-arrow-btn {{
-                width: 44px;
-                height: 44px;
-                min-width: 44px;
-                min-height: 44px;
+                width: clamp(36px, 4.2vw, 44px);
+                height: clamp(36px, 4.2vw, 44px);
+                min-width: clamp(36px, 4.2vw, 44px);
+                min-height: clamp(36px, 4.2vw, 44px);
                 border-radius: 50%;
                 background: linear-gradient(135deg, rgba(30, 41, 59, 0.95), rgba(15, 23, 42, 0.98));
                 border: 2px solid rgba(251, 191, 36, 0.6);
                 color: #FBBF24;
-                font-size: 1.35rem;
+                font-size: clamp(1.15rem, 1.6vw, 1.35rem);
                 font-weight: 900;
                 line-height: 1;
                 display: flex;
@@ -270,21 +274,24 @@ def render_puzzle_board(
 
             .puzzle-arena {{
                 position: relative;
+                flex: 0 1 620px;
                 width: 100%;
-                max-width: 460px;
+                max-width: 620px;
                 aspect-ratio: {aspect_ratio};
                 background: { "rgba(15, 23, 42, 0.7)" if is_kids else "#0F172A" };
                 border: 2.5px solid { "rgba(251, 191, 36, 0.5)" if is_kids else "rgba(255, 255, 255, 0.12)" };
                 border-radius: { "16px" if is_kids else "12px" };
-                padding: { "6px" if is_kids else "6px" };
+                padding: clamp(3px, 0.8vw, 7px);
                 box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
                 display: grid;
                 grid-template-rows: repeat({rows}, 1fr);
                 grid-template-columns: repeat({cols}, 1fr);
-                gap: { "6px" if is_kids else "5px" };
+                gap: clamp(3px, 0.8vw, 7px);
                 overflow: hidden;
                 touch-action: none;
                 overscroll-behavior: none;
+                box-sizing: border-box;
+                flex-shrink: 1;
                 transition: gap 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease, transform 0.4s ease;
             }}
 
@@ -568,42 +575,52 @@ def render_puzzle_board(
                     max-width: 100% !important;
                 }}
                 .puzzle-toolbar {{
-                    border-radius: 12px;
-                    padding: 5px 8px;
-                    gap: 6px;
+                    border-radius: 14px;
+                    padding: 4px 8px;
+                    gap: 5px;
                 }}
                 .target-flag-card {{
-                    padding: 2px 7px 2px 2px;
+                    padding: 2px 8px 2px 2px;
+                    gap: 6px;
                 }}
                 .target-flag-thumb {{
-                    width: 30px;
-                    height: 20px;
+                    width: 44px;
+                    height: 29px;
+                    border-radius: 5px;
                 }}
                 .target-flag-label {{
-                    font-size: 0.7rem;
+                    font-size: 0.72rem;
                 }}
                 .speech-btn {{
-                    font-size: 0.76rem;
-                    padding: 4px 10px;
+                    font-size: 0.74rem;
+                    padding: 4px 8px;
+                    gap: 4px;
                 }}
                 .moves-pill {{
-                    font-size: 0.72rem;
-                    padding: 3px 8px;
+                    font-size: 0.7rem;
+                    padding: 3px 6px;
+                    gap: 3px;
                 }}
                 .arena-row {{
-                    gap: 8px;
+                    gap: 6px;
+                    padding: 0 1px;
                 }}
                 .nav-arrow-btn {{
-                    width: 38px;
-                    height: 38px;
-                    min-width: 38px;
-                    min-height: 38px;
-                    font-size: 1.15rem;
+                    width: 36px;
+                    height: 36px;
+                    min-width: 36px;
+                    min-height: 36px;
+                    font-size: 1.1rem;
                 }}
                 .puzzle-arena {{
-                    max-width: 340px;
-                    gap: 4px !important;
-                    padding: 4px !important;
+                    width: min(calc(100% - 84px), 360px);
+                    gap: 3px !important;
+                    padding: 3px !important;
+                    border-radius: 10px !important;
+                }}
+                .puzzle-tile {{
+                    border-radius: 6px !important;
+                    border-width: 1.5px !important;
                 }}
             }}
 
@@ -1346,9 +1363,41 @@ def render_puzzle_board(
                 }}
             }}, {{ passive: false }});
 
+            function syncIframeHeight() {{
+                try {{
+                    const bottomBar = document.getElementById('bottom-bar');
+                    let neededHeight = 500;
+                    if (bottomBar) {{
+                        const rect = bottomBar.getBoundingClientRect();
+                        neededHeight = Math.ceil(rect.bottom + window.scrollY + 12);
+                    }} else {{
+                        neededHeight = Math.max(document.body.scrollHeight, document.body.offsetHeight);
+                    }}
+                    if (window.parent && window.parent.document) {{
+                        const iframes = window.parent.document.querySelectorAll('iframe[title="st.iframe"]');
+                        iframes.forEach(iframe => {{
+                            if (iframe.contentWindow === window) {{
+                                iframe.style.setProperty('height', `${{neededHeight}}px`, 'important');
+                                if (iframe.parentElement) {{
+                                    iframe.parentElement.style.setProperty('height', `${{neededHeight}}px`, 'important');
+                                }}
+                            }}
+                        }});
+                    }}
+                }} catch (e) {{}}
+            }}
+
+            window.addEventListener('resize', syncIframeHeight);
+            if (window.ResizeObserver) {{
+                const ro = new ResizeObserver(() => syncIframeHeight());
+                ro.observe(document.body);
+            }}
+
             window.addEventListener('load', () => {{
                 renderBoard();
                 startTimer();
+                setTimeout(syncIframeHeight, 80);
+                setTimeout(syncIframeHeight, 350);
                 if (isKids) {{
                     setTimeout(() => {{ speakCountryName(); }}, 500);
                 }}
